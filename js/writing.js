@@ -49,7 +49,7 @@ App.route('writing',async(path,p)=>{
   const B=await load();
   if(path[1]==='b')return practice(B,p);
   const st=App.store(),dr=st.writing||{};
-  const dates=Object.entries(TEST).map(([k,d])=>{const n=App.daysTo(d);return `<div><div class="n">${n>0?n:(n===0?'วันนี้!':'ผ่านแล้ว')}</div><div>${n>0?'วัน · ':''}section ${k}</div><small>${new Date(d+'T00:00:00+07:00').toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'numeric'})}</small></div>`}).join('');
+  const dates=Object.entries(TEST).map(([k,d])=>{const n=App.daysTo(d);return `<div><div class="n">${n>0?n:(n===0?'วันนี้!':'ผ่านแล้ว')}</div><div>${n>0?'วัน · ':''}section ${k}</div><small>${new Date(d+'T00:00:00+07:00').toLocaleDateString('th-TH-u-ca-gregory',{day:'numeric',month:'short',year:'numeric'})}</small></div>`}).join('');
   const list=k=>B.filter(b=>b.src===k).map(b=>`<a class="tile" href="#/writing/b?id=${b.id}"><b>${E(b.name)}</b><span>${E(b.notes.location)} · ${E(b.notes.time)}${dr[b.id]&&dr[b.id].text?` · ร่างไว้ ${words(dr[b.id].text)} คำ`:''}</span></a>`).join('');
   App.view(`<h1>Writing Test · เขียนบรรยายสิ่งก่อสร้าง</h1>
   <div class="cd cd3">${dates}</div>

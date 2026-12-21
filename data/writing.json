@@ -60,8 +60,8 @@
     "dollar|usd|\\$"
    ]
   },
-  "model": "The Colosseum is situated in Rome, Italy. It was built by Emperor Vespasian and Emperor Titus. Construction began in 72 AD and was completed in 80 AD. It was originally a theater where people watched gladiator fights, animal hunts and plays about old myths. It is famous for its massive stone and concrete architecture, which symbolizes Roman engineering mastery. It is the largest amphitheater ever built in the Roman Empire, and it hosted events for up to 50,000 spectators in ancient times. It is one of the New Seven Wonders of the World. It is open from 8:30 a.m. to 7:00 p.m., and the entrance fee is 20 US dollars. I would like to visit it because I love history.",
-  "words": 120
+  "model": "The Colosseum is situated in Rome, Italy. It was built by Emperor Vespasian and Emperor Titus. Construction began in 72 and was completed in 80 AD. It was a theater where people watched gladiator fights, animal hunts and plays about old myths. It is famous for its massive stone and concrete architecture, symbolizing Roman engineering mastery. It is the largest amphitheater ever built in the Roman Empire and hosted up to 50,000 spectators. It is one of the New Seven Wonders of the World. It is open from 8:30 a.m. to 7:00 p.m., and the entrance fee is 20 US dollars. I would like to visit it because I love history.",
+  "words": 111
  },
  {
   "id": "hagia-sophia",
@@ -118,8 +118,8 @@
     "euro|€"
    ]
   },
-  "model": "Hagia Sophia is situated in Istanbul, Turkey. It was built by the Byzantine emperor Justinian I. Construction began in 532 AD and was completed in 537 AD. It was originally a Christian church, and it served as a major cultural and historical site. It is famous as a center of religious, political and artistic life for the Byzantine world. It is also an architectural and cultural icon of Byzantine and Eastern Orthodox civilization. There is a park in front of the building. It is open from 9:00 a.m. to 7:30 p.m., and the entrance fee is 25 euros. I would like to visit it because I am interested in history and art, and I want to relax in the park.",
-  "words": 120
+  "model": "Hagia Sophia is situated in Istanbul, Turkey. It was built by the Byzantine emperor Justinian I. Construction began in 532 AD and was completed in 537 AD. It was a Christian church serving as a major cultural and historical site. It is famous as a center of religious, political and artistic life for the Byzantine world. It is an architectural and cultural icon of Byzantine and Eastern Orthodox civilization. There is a park in front. It is open from 9:00 a.m. to 7:30 p.m., and the entrance fee is 25 euros. I would like to visit it because I love history and art, and I want to relax in the park.",
+  "words": 111
  },
  {
   "id": "wat-pho",
@@ -175,8 +175,8 @@
     "dollar|usd|\\$"
    ]
   },
-  "model": "Wat Pho is a famous temple which is situated in Bangkok, Thailand. It was built by King Rama I in the late 18th century. It was originally a place to house the reclining Buddha and to educate people. It is famous for its reclining Buddha statue, which is one of the largest and most well-known in Thailand. When you go inside, you can see large and majestic pagodas. There are also displays about traditional Thai massage and medicine. The temple is open from 8:00 a.m. to 6:30 p.m., and the entrance fee is only 5 US dollars. I would like to visit Wat Pho because I want to learn about Thai culture and try a Thai massage.",
-  "words": 117
+  "model": "Wat Pho is situated in Bangkok, Thailand. It was built by King Rama I in the late 18th century. It was originally a place to house the reclining Buddha and to educate people. It is famous for its reclining Buddha statue, which is one of the largest and most well-known in Thailand. When you go inside, you can see large and majestic pagodas. There are also displays about traditional Thai massage and medicine. The temple is open from 8:00 a.m. to 6:30 p.m., and the entrance fee is only 5 US dollars. I would like to visit Wat Pho because I want to learn about Thai culture and try a Thai massage.",
+  "words": 112
  },
  {
   "id": "eiffel",
@@ -234,8 +234,8 @@
     "euro|€"
    ]
   },
-  "model": "The Eiffel Tower is situated in Paris, France. It was designed and built by Gustave Eiffel's engineering company. Construction began in 1887 and was completed in 1889. It was originally built as an entrance arch for the 1889 World's Fair. It is famous for being an iron tower about 330 metres tall, and it was the tallest man-made structure in the world until 1930. There are three levels with restaurants, and when you go up, you can see amazing views of Paris. It is open from 9:30 a.m. to 11:00 p.m., and the entrance fee is 30 euros. I would like to visit it because I want to see Paris at night from the top.",
-  "words": 115
+  "model": "The Eiffel Tower is situated in Paris, France. It was designed and built by Gustave Eiffel's engineering company. Construction began in 1887 and was completed in 1889. It was built as an entrance arch for the 1889 World's Fair. It is famous for being an iron tower about 330 metres tall, and it was the tallest man-made structure in the world until 1930. There are three levels with restaurants, and when you go up, you can see amazing views of Paris. It is open from 9:30 a.m. to 11:00 p.m., and the entrance fee is 30 euros. I would like to visit it because I want to see Paris from the top.",
+  "words": 112
  },
  {
   "id": "taj-mahal",
@@ -293,8 +293,8 @@
     "dollar|usd|\\$"
    ]
   },
-  "model": "The Taj Mahal is situated in Agra, India. It was built by the Mughal emperor Shah Jahan as a tomb for his wife, Mumtaz Mahal. Construction began in 1632 and was completed in 1653. It is famous for its white marble, which changes colour in the sunlight. When you go in, you can see beautiful gardens and a long pool that reflects the building. It is also one of the New Seven Wonders of the World. It is open from sunrise to sunset, but it is closed on Fridays. The entrance fee is 15 US dollars. I would like to visit it because I want to see this famous symbol of love with my own eyes.",
-  "words": 116
+  "model": "The Taj Mahal is situated in Agra, India. It was built by the Mughal emperor Shah Jahan as a tomb for his wife, Mumtaz Mahal. Construction began in 1632 and was completed in 1653. It is famous for its white marble, which changes colour in the sunlight. When you go in, you can see beautiful gardens and a long pool that reflects the building. It is also one of the New Seven Wonders of the World. It is open from sunrise to sunset but closed on Fridays. The entrance fee is 15 US dollars. I would like to visit it because I want to see this famous symbol of love.",
+  "words": 110
  },
  {
   "id": "sydney-opera-house",
@@ -351,8 +351,8 @@
     "dollar|aud|\\$"
    ]
   },
-  "model": "The Sydney Opera House is a world-famous building which is situated in Sydney, Australia. It was designed by the Danish architect Jørn Utzon. Construction began in 1959 and was completed in 1973. It was built as a performing arts centre for opera, concerts and theatre. It is famous for its white roof, which looks like the sails of a ship. It has been a UNESCO World Heritage Site since 2007, and there are more than 1,500 performances there every year. Guided tours are available from 9:00 a.m. to 5:00 p.m., and a ticket costs 45 Australian dollars. I would like to visit it because I love music, and I want to watch a concert in such a special place.",
-  "words": 119
+  "model": "The Sydney Opera House is situated in Sydney, Australia. It was designed by the Danish architect Jørn Utzon. Construction began in 1959 and was completed in 1973. It was built as a performing arts centre for opera, concerts and theatre. It is famous for its white roof, which looks like the sails of a ship. It has been a UNESCO World Heritage Site since 2007, and there are more than 1,500 performances there every year. Guided tours are available from 9:00 a.m. to 5:00 p.m., and a ticket costs 45 Australian dollars. I would like to visit it because I love music and want to watch a concert there.",
+  "words": 109
  },
  {
   "id": "wat-arun",
@@ -464,7 +464,7 @@
     "baht"
    ]
   },
-  "model": "Wat Phra That Doi Suthep is situated on Doi Suthep mountain in Chiang Mai, Thailand. It was built by King Kue Na of the Lanna Kingdom, and construction was completed in 1383. It was originally built to keep a relic of the Buddha. It is famous for its shining golden chedi. To reach the temple, you climb a long staircase of over 300 steps with naga railings. When you get to the top, you can see a wonderful view of Chiang Mai city. The temple is open from 6:00 a.m. to 6:00 p.m., and the entrance fee is 30 baht. I would like to visit it because I want to watch the sunset over the city.",
-  "words": 116
+  "model": "Wat Phra That Doi Suthep is situated on Doi Suthep mountain in Chiang Mai, Thailand. It was built by King Kue Na of the Lanna Kingdom, and construction was completed in 1383. It was built to keep a relic of the Buddha. It is famous for its shining golden chedi. To reach the temple, you climb a long staircase of over 300 steps with naga railings. When you get to the top, you can see a wonderful view of Chiang Mai city. It is open from 6:00 a.m. to 6:00 p.m., and the entrance fee is 30 baht. I would like to visit it because I want to watch the sunset over the city.",
+  "words": 114
  }
 ]
