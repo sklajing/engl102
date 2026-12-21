@@ -1,0 +1,377 @@
+6A|v|bill|บิล ใบเสร็จค่าอาหาร|Could we have the bill, please?
+6A|v|menu|เมนูอาหาร|Can I see the menu?
+6A|v|starter|อาหารเรียกน้ำย่อย|I'll have soup as a starter.
+6A|v|main course|จานหลัก|The main course was fish.
+6A|v|dessert|ของหวาน|We shared a chocolate dessert.
+6A|v|waiter|พนักงานเสิร์ฟ|The waiter brought our drinks.
+6A|v|chef|เชฟ พ่อครัว|The chef came out to say hello.
+6A|v|tip|ทิป|We left a 10% tip.
+6A|v|service charge|ค่าบริการ|A 12% service charge is included.
+6A|v|reservation|การจองโต๊ะ|I have a reservation for four.
+6A|v|napkin|ผ้า/กระดาษเช็ดปาก|Put your napkin on your lap.
+6A|v|tablecloth|ผ้าปูโต๊ะ|The tablecloth was white.
+6A|v|plate|จาน|He put the food on a plate.
+6A|v|fork|ส้อม|Use a fork and knife.
+6A|v|spoon|ช้อน|A spoon for the soup, please.
+6A|v|glass|แก้ว|She filled my glass with water.
+6A|v|jug|เหยือก|A jug of water, please.
+6A|v|candle|เทียน|There was a candle on every table.
+6A|c|book a table|จองโต๊ะ|I'd like to book a table for Friday.
+6A|c|order a meal|สั่งอาหาร|We ordered a meal for two.
+6A|c|ask for the bill|ขอบิล|Let's ask for the bill.
+6A|c|pay the bill|จ่ายบิล|Who is paying the bill?
+6A|c|leave a tip|ให้ทิป|Don't forget to leave a tip.
+6A|c|make a complaint|ร้องเรียน|He made a complaint to the manager.
+6A|v|tender|(เนื้อ) นุ่ม|The steak was very tender.
+6A|v|bland|จืดชืด|The soup was bland.
+6A|v|spicy|เผ็ด|I can't eat very spicy food.
+6A|v|raw|ดิบ|The chicken was still raw.
+6A|v|packed|แน่นขนัด|The restaurant was packed.
+6A|g|have to + V1 (ใช้เมื่อไหร่)|ต้องทำ เพราะกฎ/สถานการณ์บังคับ|You have to wear a seat belt.
+6A|g|don't have to + V1|ไม่จำเป็นต้อง (ทำก็ได้ไม่ทำก็ได้)|You don't have to pay. It's free.
+6A|g|mustn't + V1|ห้ามทำ|You mustn't park here.
+6A|g|should / ought to + V1|ควรทำ (คำแนะนำ)|You should see a doctor.
+6A|g|อดีตของ have to / must|had to (must ไม่มีรูปอดีต)|I had to leave early.
+6A|g|ถามด้วย have to|Do/Does + ประธาน + have to + V1?|Do you have to work tonight?
+6A|g|needn't + V1|ไม่จำเป็นต้อง (= don't have to)|You needn't come.
+6A|t|กับดัก: don't have to ≠ mustn't|don't have to = ไม่จำเป็น · mustn't = ห้าม|You mustn't smoke. / You don't have to smoke.
+6A|t|กับดัก: modal + to|must/should/can ไม่มี to ตามหลัง|You should go. ✗ You should to go.
+6A|t|กับดัก: ประธานเอกพจน์|he/she/it → has to|She has to work today.
+6A|t|กับดัก: ought|ought ต้องตามด้วย to|You ought to rest. ✗ You ought rest.
+6A|t|กับดัก: has/have to ปฏิเสธ|doesn't have to ไม่ใช่ hasn't to|He doesn't have to wait.
+6B|v|drill|สว่าน|He used a drill to make a hole.
+6B|v|hammer|ค้อน|Pass me the hammer.
+6B|v|screwdriver|ไขควง|I need a screwdriver.
+6B|v|saw|เลื่อย|Use a saw to cut the wood.
+6B|v|ladder|บันได|He climbed the ladder.
+6B|v|spanner|ประแจ|Tighten the nut with a spanner.
+6B|v|pliers|คีม|Hold it with pliers.
+6B|v|paintbrush|พู่กัน แปรงทาสี|She cleaned the paintbrush.
+6B|v|torch|ไฟฉาย|Take a torch. It's dark.
+6B|v|plug|ปลั๊ก|Pull out the plug.
+6B|v|fuse|ฟิวส์|The fuse has blown.
+6B|v|glue|กาว|Use glue to stick it.
+6B|v|nail|ตะปู|He hit the nail with a hammer.
+6B|v|screw|สกรู|Turn the screw.
+6B|v|tap|ก๊อกน้ำ|The tap is dripping.
+6B|v|plumber|ช่างประปา|We called a plumber.
+6B|v|electrician|ช่างไฟ|The electrician fixed the wiring.
+6B|p|put up (a shelf)|ติดตั้ง|He put up a shelf.
+6B|p|take down|ถอดลง รื้อออก|Take down the curtains.
+6B|p|break down|(เครื่อง) เสีย|My car broke down.
+6B|c|do it yourself (DIY)|ทำเอง ซ่อมเอง|I love DIY.
+6B|c|fix a leak|ซ่อมรอยรั่ว|He fixed the leak.
+6B|c|change a light bulb|เปลี่ยนหลอดไฟ|Can you change the light bulb?
+6B|g|can = ความสามารถปัจจุบัน|ทำได้|I can swim.
+6B|g|could = ความสามารถในอดีต|เคยทำได้|I could swim when I was five.
+6B|g|be able to ใช้เมื่อ|ใช้แทน can ในกาลอื่น|I'll be able to drive next year.
+6B|g|was/were able to|ทำสำเร็จครั้งเดียวในอดีต|He was able to fix it.
+6B|g|can / can't = อนุญาต|ขอ/ให้/ห้ามอนุญาต|You can't park here.
+6B|g|must be|เดาว่าใช่แน่ ๆ|He must be tired.
+6B|g|can't be|เดาว่าเป็นไปไม่ได้|That can't be Tom.
+6B|t|กับดัก: could (สำเร็จครั้งเดียว)|ใช้ was able to|I was able to pass the test.
+6B|t|กับดัก: can ไม่มีอนาคต|will be able to|I will be able to go.
+6B|t|กับดัก: mustn't ไม่ใช่เดา|เดาว่าเป็นไปไม่ได้ใช้ can't|She can't be at home.
+6B|t|กับดัก: modal + V1|can + V1 เท่านั้น|She can swim. ✗ She can swims.
+7A|v|withdraw|ถอนเงิน|I withdrew £50.
+7A|v|deposit|ฝากเงิน|He deposited a cheque.
+7A|v|PIN|รหัสบัตร|Enter your PIN.
+7A|v|balance|ยอดเงินคงเหลือ|Check your balance.
+7A|v|receipt|ใบเสร็จ|Take your receipt.
+7A|v|cash machine / ATM|ตู้เอทีเอ็ม|There's an ATM near here.
+7A|v|overdraft|การเบิกเงินเกินบัญชี|I'm in my overdraft.
+7A|v|loan|เงินกู้|She took out a loan.
+7A|v|interest|ดอกเบี้ย|The bank pays 2% interest.
+7A|v|savings|เงินออม|He has some savings.
+7A|v|donate|บริจาค|They donate to charity.
+7A|c|insert your card|เสียบบัตร|Insert your card.
+7A|c|take out money|ถอนเงิน|I took out €100.
+7A|c|pay off a loan|ผ่อนหนี้หมด|He paid off his loan.
+7A|p|take out|ถอนเงิน / เอาออก|Take out some cash.
+7A|p|pay back|คืนเงิน|I'll pay you back on Friday.
+7A|p|run out of|หมด|We ran out of cash.
+7A|p|save up|เก็บเงิน|I'm saving up for a car.
+7A|p|cut down on|ลด|Cut down on spending.
+7A|p|pick up (someone)|ไปรับ|I'll pick you up at six.
+7A|p|turn down|ลดเสียง / ปฏิเสธ|Turn down the music.
+7A|p|turn up|เพิ่มเสียง / ปรากฏตัว|Turn up the volume.
+7A|p|switch off|ปิด|Switch off the light.
+7A|p|look after|ดูแล|Look after your sister.
+7A|p|look for|มองหา|I'm looking for my keys.
+7A|p|give up|เลิก ยอมแพ้|He gave up smoking.
+7A|p|fill in|กรอก (แบบฟอร์ม)|Fill in this form.
+7A|p|take off|(เครื่องบิน) ขึ้น / ถอด|The plane took off.
+7A|p|call off|ยกเลิก|The match was called off.
+7A|p|get on with|เข้ากันได้|I get on with my boss.
+7A|p|sort out|จัดการ คัดแยก|Let's sort it out.
+7A|g|phrasal verb ไม่มีกรรม|กรรมไม่มี เช่น break down|The car broke down.
+7A|g|phrasal verb แยกได้|กรรมคั่นกลางได้|Turn the TV off.
+7A|g|แยกได้ + สรรพนาม|สรรพนามต้องคั่นกลาง|Turn it off. ✗ Turn off it.
+7A|g|phrasal verb แยกไม่ได้|กรรมอยู่หลังเสมอ|Look after him.
+7A|t|กับดัก: look for/after|look for = ตามหา · look after = ดูแล|I look after my dog.
+7A|t|กับดัก: turn down|turn down = ลดเสียง/ปฏิเสธ|He turned down the job.
+7B|v|audience|ผู้ชม|The audience clapped.
+7B|v|cast|นักแสดงทั้งหมด|The cast bowed.
+7B|v|stage|เวที|Actors on stage.
+7B|v|interval|ช่วงพักครึ่ง|We had a drink in the interval.
+7B|v|encore|เล่นเพิ่ม|The band played an encore.
+7B|v|rehearsal|การซ้อม|There's a rehearsal today.
+7B|v|review|บทวิจารณ์|The review was good.
+7B|v|plot|เนื้อเรื่อง|The plot was exciting.
+7B|v|conductor|วาทยกร|The conductor lifted her arms.
+7B|v|orchestra|วงออร์เคสตรา|A large orchestra.
+7B|c|book tickets|จองตั๋ว|Book tickets online.
+7B|c|sold out|ตั๋วหมด|It was sold out.
+7B|c|front row|แถวหน้า|We sat in the front row.
+7B|c|live music|ดนตรีสด|They play live music.
+7B|g|enjoy + V-ing|ชอบทำ|I enjoy dancing.
+7B|g|avoid + V-ing|หลีกเลี่ยง|Avoid driving at night.
+7B|g|finish + V-ing|ทำเสร็จ|Finish reading.
+7B|g|suggest + V-ing|เสนอแนะ|I suggest going.
+7B|g|decide + to V1|ตัดสินใจ|I decided to leave.
+7B|g|hope + to V1|หวังว่า|I hope to see you.
+7B|g|want + to V1|อยาก|I want to go.
+7B|g|afford + to V1|มีเงินพอที่จะ|I can't afford to buy it.
+7B|g|promise + to V1|สัญญาว่า|She promised to call.
+7B|g|let + กรรม + V1|ให้ (อนุญาต)|Let me help you.
+7B|g|make + กรรม + V1|บังคับให้|She made me wait.
+7B|g|ask + กรรม + to V1|ขอให้|He asked me to wait.
+7B|g|want + กรรม + to V1|อยากให้|I want you to come.
+7B|g|บุพบท + V-ing|หลัง about/at/of/in ใช้ V-ing|He's good at singing.
+7B|g|look forward to + V-ing|รอคอยที่จะ|I look forward to seeing you.
+7B|t|forget to V1 / forget V-ing|ลืมทำ / ลืมว่าเคยทำ|I forgot to lock it.
+7B|t|remember to V1 / V-ing|จำว่าต้องทำ / จำได้ว่าเคยทำ|I remember meeting him.
+7B|t|stop to V1 / stop V-ing|หยุดเพื่อทำ / เลิกทำ|He stopped smoking.
+7B|t|กับดัก: let/make ไม่มี to|let me go ✗ let me to go|My dad let me drive.
+7B|t|กับดัก: to ตัวสุดท้ายที่เป็นบุพบท|look forward to + V-ing|I look forward to meeting you.
+8A|v|diet|อาหารที่กิน / การควบคุมอาหาร|a healthy diet
+8A|v|exercise|ออกกำลังกาย|Exercise helps.
+8A|v|gym|ยิม|I go to the gym.
+8A|v|fit|แข็งแรง|He's fit.
+8A|v|stress|ความเครียด|reduce stress
+8A|v|massage|นวด|a foot massage
+8A|v|manicure|ทำเล็บมือ|She had a manicure.
+8A|v|facial|ทำหน้า|a relaxing facial
+8A|v|haircut|ตัดผม|I need a haircut.
+8A|v|dye|ย้อม|She dyed her hair.
+8A|v|sun cream|ครีมกันแดด|Use sun cream.
+8A|v|check-up|ตรวจสุขภาพ|a dental check-up
+8A|v|spa|สปา|a weekend at a spa
+8A|c|on a diet|กำลังคุมอาหาร|I'm on a diet.
+8A|c|put on weight|น้ำหนักขึ้น|I put on weight.
+8A|c|lose weight|ลดน้ำหนัก|She lost weight.
+8A|c|stay in shape|รักษารูปร่าง|He stays in shape.
+8A|c|have a massage|ไปนวด|I had a massage.
+8A|c|make an appointment|นัดหมาย|Make an appointment.
+8A|p|warm up|วอร์มอัพ|Warm up first.
+8A|p|work out|ออกกำลังกาย|He works out daily.
+8A|p|cut down on|ลด|Cut down on sugar.
+8A|p|give up (smoking)|เลิก|He gave up smoking.
+8A|g|have something done (โครงสร้าง)|have + กรรม + V3|I had my hair cut.
+8A|g|have something done ใช้เมื่อไหร่|จ้างหรือให้คนอื่นทำให้|She has her car washed.
+8A|g|ปัจจุบันง่าย|have/has + กรรม + V3|I have my eyes tested.
+8A|g|อดีต|had + กรรม + V3|He had his bike repaired.
+8A|g|ปฏิเสธ|don't/doesn't have + กรรม + V3|I don't have my nails done.
+8A|g|คำถาม|Do/Does ... have + กรรม + V3?|Do you have your hair dyed?
+8A|g|ใช้กับเรื่องไม่ดีได้|เกิดกับเราโดยไม่ตั้งใจ|He had his phone stolen.
+8A|g|ต่อเนื่อง|am/is/are having + กรรม + V3|I'm having my nails done.
+8A|t|กับดัก: ใช้ V3 ไม่ใช่ V1|have my car repaired ✗ repair|I had it cut.
+8A|t|กับดัก: had my hair cut ≠ had cut my hair|ประโยคหลังคือทำเอง|I had cut my hair. (ตัดเอง)
+8A|t|กับดัก: อย่าใช้ do|✗ do my hair cut|I had my hair cut.
+8A|t|กับดัก: รูป passive|my hair was cut ≠ have my hair cut|I had it cut.
+8B|v|battle|ยุทธการ การสู้รบ|the Battle of Hastings
+8B|v|war|สงคราม|a long war
+8B|v|army|กองทัพ|a huge army
+8B|v|soldier|ทหาร|a brave soldier
+8B|v|general|นายพล|The general led the army.
+8B|v|enemy|ศัตรู|The enemy attacked.
+8B|v|siege|การล้อมเมือง|a long siege
+8B|v|treaty|สนธิสัญญา|a peace treaty
+8B|v|castle|ปราสาท|an old castle
+8B|v|palace|พระราชวัง|a royal palace
+8B|v|cathedral|วิหารใหญ่|St Paul's Cathedral
+8B|v|tower|หอคอย|the Tower of London
+8B|v|landmark|สถานที่สำคัญ|a famous landmark
+8B|v|ruins|ซากปรักหักพัง|the ruins of a temple
+8B|v|wall|กำแพง|thick stone walls
+8B|c|win a battle|ชนะการสู้รบ|They won the battle.
+8B|c|lose a war|แพ้สงคราม|They lost the war.
+8B|c|restore a building|บูรณะอาคาร|restore the palace
+8B|c|invade a country|บุกประเทศ|They invaded the country.
+8B|v|surrender|ยอมแพ้|The army surrendered.
+8B|v|capture|ยึด จับ|They captured the castle.
+8B|v|destroy|ทำลาย|The fire destroyed the city.
+8B|g|passive (โครงสร้าง)|be + V3 (+ by ผู้กระทำ)|The book was written by Orwell.
+8B|g|passive ปัจจุบัน|am/is/are + V3|English is spoken here.
+8B|g|passive อดีต|was/were + V3|The castle was built in 1100.
+8B|g|passive อนาคต|will be + V3|It will be finished soon.
+8B|g|passive present perfect|has/have been + V3|It has been repaired.
+8B|g|passive กำลังเกิดขึ้น|am/is/are being + V3|The road is being repaired.
+8B|g|passive ใช้เมื่อไหร่|เน้นผลหรือสิ่งที่ถูกกระทำ ไม่รู้/ไม่สำคัญว่าใครทำ|My bike was stolen.
+8B|g|by + ผู้กระทำ|ใส่เมื่อผู้กระทำสำคัญ|Hamlet was written by Shakespeare.
+8B|g|ปฏิเสธ passive|isn't/wasn't/hasn't been + V3|It wasn't finished.
+8B|g|คำถาม passive|Was/Were + กรรม + V3?|Was it built in 1066?
+8B|t|กับดัก: ใช้ V3|was built ✗ was build|It was built in 1889.
+8B|t|กับดัก: was/were ตามประธาน|The castles were built|The castle was built. / The castles were built.
+8B|t|กับดัก: ไม่ใส่ be|✗ It built in 1889|It was built in 1889.
+8B|t|กับดัก: active กับ passive|The dog bit him ≠ He was bitten|He was bitten by a dog.
+9A|v|word building|การสร้างคำ|happy → happiness
+9A|v|prefix|คำนำหน้า|un-, dis-, im-
+9A|v|suffix|คำลงท้าย|-ness, -tion
+9A|v|ability|ความสามารถ|Her ability is amazing.
+9A|v|discussion|การอภิปราย|a long discussion
+9A|v|disagreement|ความไม่เห็นด้วย|a disagreement
+9A|v|construction|การก่อสร้าง|the construction of a bridge
+9A|v|distance|ระยะทาง|a long distance
+9A|v|anger|ความโกรธ|He shouted in anger.
+9A|v|successful|ประสบความสำเร็จ|a successful business
+9A|v|helpful|ช่วยเหลือดี|a helpful neighbour
+9A|v|careful|ระมัดระวัง|Be careful!
+9A|v|illegal|ผิดกฎหมาย|It's illegal to park.
+9A|v|unsafe|ไม่ปลอดภัย|an unsafe road
+9A|v|impossible|เป็นไปไม่ได้|an impossible task
+9A|v|impolite|ไม่สุภาพ|It's impolite to shout.
+9A|v|dishonest|ไม่ซื่อสัตย์|a dishonest man
+9A|g|reported speech: present simple|→ past simple|"I like it." → He said he liked it.
+9A|g|reported: will|→ would|"I'll go." → She said she would go.
+9A|g|reported: present perfect|→ past perfect|"I've finished." → He said he had finished.
+9A|g|reported: can|→ could|"I can swim." → She said she could swim.
+9A|g|reported: past simple|→ past perfect|"I saw him." → She said she had seen him.
+9A|g|reported question (wh-)|ไม่ใช้ do/does + เรียงบอกเล่า|"Where do you live?" → He asked where I lived.
+9A|g|reported question (yes/no)|if / whether|"Are you OK?" → She asked if I was OK.
+9A|g|reported command|tell/ask + กรรม + to V1|"Sit down." → He told me to sit down.
+9A|g|reported negative command|tell + กรรม + not to V1|"Don't go." → He told me not to go.
+9A|g|เปลี่ยนคำบอกเวลา|tomorrow → the next day · yesterday → the day before|"Tomorrow" → the next day
+9A|g|เปลี่ยนที่|here → there · this → that|"here" → there
+9A|g|say vs tell|say (to) ไม่มีกรรมตรง · tell + คน|He told me. / He said to me.
+9A|t|กับดัก: tell ต้องมีคน|✗ He told that ... ✓ He told me that ...|He told me that he was tired.
+9A|t|กับดัก: ไม่ต้องกลับประธาน|✗ He asked where did I live|He asked where I lived.
+9A|t|กับดัก: ตัด ? ออก|ประโยครายงานไม่มี ? |She asked what time it was.
+9A|t|กับดัก: ถอยกาลไม่ถอย|ไม่ถอยถ้าข้อเท็จจริงยังจริง|"The Earth is round." → He said it is round.
+9A|t|กับดัก: ask ไม่ใช่ say|He asked me to ... ไม่ใช่ said me to|He asked me to wait.
+9B|v|groom|เจ้าบ่าว|The groom wore a suit.
+9B|v|bride|เจ้าสาว|The bride wore white.
+9B|v|best man|เพื่อนเจ้าบ่าว|The best man gave a speech.
+9B|v|bridesmaid|เพื่อนเจ้าสาว|She was a bridesmaid.
+9B|v|guest|แขก|There were 100 guests.
+9B|v|ceremony|พิธี|a short ceremony
+9B|v|reception|งานเลี้ยงรับรอง|The reception was at a hotel.
+9B|v|honeymoon|ฮันนีมูน|on honeymoon
+9B|v|anniversary|วันครบรอบ|our tenth anniversary
+9B|v|engagement|การหมั้น|an engagement ring
+9B|v|veil|ผ้าคลุมหน้า|a white veil
+9B|v|confetti|กระดาษสีโปรย|They threw confetti.
+9B|v|wedding cake|เค้กแต่งงาน|a three-tier cake
+9B|v|invitation|บัตรเชิญ|a wedding invitation
+9B|c|get married|แต่งงาน|They got married in June.
+9B|c|get engaged|หมั้น|They got engaged.
+9B|c|propose to someone|ขอแต่งงาน|He proposed to her.
+9B|c|go on honeymoon|ไปฮันนีมูน|They went on honeymoon.
+9B|c|get divorced|หย่า|They got divorced.
+9B|g|third conditional (โครงสร้าง)|If + had + V3, would have + V3|If I had known, I would have told you.
+9B|g|third conditional ใช้เมื่อไหร่|เหตุการณ์ในอดีตที่ไม่เป็นจริง และผลของมัน|If I had studied, I'd have passed.
+9B|g|ห้าม would ใน if|✗ If I would have known|If I had known ...
+9B|g|ย่อ|had → 'd, would → 'd|If I'd known, I'd have told you.
+9B|g|ปฏิเสธ|hadn't + V3 / wouldn't have + V3|If it hadn't rained, we'd have gone.
+9B|g|past perfect โครงสร้าง|had + V3|She had left.
+9B|g|past perfect ใช้เมื่อไหร่|เหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีต|When I arrived, the film had started.
+9B|g|past perfect ปฏิเสธ|hadn't + V3|He hadn't eaten.
+9B|g|past perfect + by the time|by the time + past simple|By the time we arrived, they had left.
+9B|g|past perfect + never|never + had + V3|I had never seen snow.
+9B|t|กับดัก: เปรียบเทียบกาล|past simple = ทีหลัง · past perfect = ก่อน|When I arrived, she had left.
+9B|t|กับดัก: ใช้ V3|had gone ✗ had went|He had gone.
+9B|t|กับดัก: second ≠ third|second = ไม่จริงในปัจจุบัน · third = ไม่จริงในอดีต|If I had money (ตอนนี้) / If I'd had money (เมื่อก่อน)
+9B|t|กับดัก: mixed|if + had + V3 อย่างเดียว ไม่ใส่ would|If I had known ...
+9B|t|กับดัก: had + V3 ไม่ใช่ had + V1|✗ had study|I had studied.
+6B|v|bucket|ถัง|Fill the bucket.
+6B|v|mop|ไม้ถูพื้น|Use a mop.
+6B|v|sandpaper|กระดาษทราย|Rub it with sandpaper.
+6B|v|tape|เทป|Stick it with tape.
+6B|c|do the decorating|ตกแต่งบ้าน/ทาสี|We did the decorating ourselves.
+6B|g|ถามความสามารถอดีต|Could you ...? / Were you able to ...?|Could you swim at five?
+7A|v|credit card|บัตรเครดิต|Pay by credit card.
+7A|v|cheque|เช็ค|a cheque for £50
+7A|v|owe|เป็นหนี้|I owe you £5.
+7B|v|actor|นักแสดง|a famous actor
+7B|v|audition|ทดสอบบท|She auditioned for the part.
+7B|v|scene|ฉาก|the last scene
+7B|v|script|บทละคร|Learn your script.
+7B|v|applaud|ปรบมือ|The crowd applauded.
+7B|v|performance|การแสดง|a great performance
+8A|v|workout|การออกกำลังกาย|a hard workout
+8A|v|personal trainer|เทรนเนอร์ส่วนตัว|a personal trainer
+8A|v|healthy|ดีต่อสุขภาพ|healthy food
+8A|v|relax|ผ่อนคลาย|Relax in a hot bath.
+8A|v|treat yourself|ให้รางวัลตัวเอง|Treat yourself to a cake.
+8B|v|invade|บุกรุก|They invaded in 1066.
+8B|v|historic|มีความสำคัญทางประวัติศาสตร์|a historic building
+8B|v|king / queen|กษัตริย์ / ราชินี|the king died
+8B|v|fortress|ป้อมปราการ|a stone fortress
+9A|v|happiness|ความสุข|Money can't buy happiness.
+9A|v|kindness|ความใจดี|Thank you for your kindness.
+9A|v|decision|การตัดสินใจ|It was a hard decision.
+9A|v|useful|มีประโยชน์|a useful tip
+9A|v|dangerous|อันตราย|a dangerous road
+9A|v|disagree|ไม่เห็นด้วย|I disagree with you.
+9B|v|marriage|การแต่งงาน|a happy marriage
+9B|v|wedding ring|แหวนแต่งงาน|a gold wedding ring
+9B|v|speech|สุนทรพจน์|The best man gave a speech.
+9B|v|propose|ขอแต่งงาน|He proposed on the beach.
+9B|v|divorce|หย่า / การหย่า|They got a divorce.
+9B|v|newlyweds|คู่บ่าวสาวใหม่|The newlyweds smiled.
+IRR|i|be – was/were – been|เป็น อยู่ คือ|She has been ill.
+IRR|i|buy – bought – bought|ซื้อ|I bought a book.
+IRR|i|catch – caught – caught|จับ ทัน|He caught the bus.
+IRR|i|come – came – come|มา|They came late.
+IRR|i|do – did – done|ทำ|I have done it.
+IRR|i|drink – drank – drunk|ดื่ม|She drank water.
+IRR|i|drive – drove – driven|ขับ|He drove home.
+IRR|i|eat – ate – eaten|กิน|We had eaten.
+IRR|i|fall – fell – fallen|ล้ม ตก|She fell off.
+IRR|i|feel – felt – felt|รู้สึก|I felt tired.
+IRR|i|find – found – found|พบ|I found my keys.
+IRR|i|forget – forgot – forgotten|ลืม|I forgot it.
+IRR|i|get – got – got|ได้ รับ|He got a letter.
+IRR|i|give – gave – given|ให้|She gave him a gift.
+IRR|i|go – went – gone|ไป|They had gone.
+IRR|i|have – had – had|มี|I had a car.
+IRR|i|hear – heard – heard|ได้ยิน|I heard a noise.
+IRR|i|hold – held – held|ถือ จัด|They held a party.
+IRR|i|keep – kept – kept|เก็บ ให้คงอยู่|I kept it.
+IRR|i|know – knew – known|รู้ จัก|I knew him.
+IRR|i|leave – left – left|ออกไป ทิ้งไว้|He left early.
+IRR|i|lend – lent – lent|ให้ยืม|I lent him €10.
+IRR|i|lose – lost – lost|ทำหาย แพ้|We lost the game.
+IRR|i|make – made – made|ทำ สร้าง|She made a cake.
+IRR|i|meet – met – met|พบ|We met in 2020.
+IRR|i|pay – paid – paid|จ่าย|I paid the bill.
+IRR|i|put – put – put|วาง|He put it down.
+IRR|i|read – read – read (ออกเสียง red)|อ่าน|I read it yesterday.
+IRR|i|ride – rode – ridden|ขี่|She rode a horse.
+IRR|i|run – ran – run|วิ่ง|He ran home.
+IRR|i|say – said – said|พูด|She said hello.
+IRR|i|see – saw – seen|เห็น|I had seen him.
+IRR|i|sell – sold – sold|ขาย|They sold the house.
+IRR|i|send – sent – sent|ส่ง|I sent a letter.
+IRR|i|sing – sang – sung|ร้องเพลง|She sang well.
+IRR|i|sit – sat – sat|นั่ง|He sat down.
+IRR|i|sleep – slept – slept|นอน|I slept badly.
+IRR|i|speak – spoke – spoken|พูด|He spoke slowly.
+IRR|i|spend – spent – spent|ใช้ (เงิน เวลา)|I spent £20.
+IRR|i|steal – stole – stolen|ขโมย|My bike was stolen.
+IRR|i|swim – swam – swum|ว่ายน้ำ|She swam fast.
+IRR|i|take – took – taken|เอา พา|It took an hour.
+IRR|i|teach – taught – taught|สอน|He taught me.
+IRR|i|tell – told – told|บอก|She told me.
+IRR|i|think – thought – thought|คิด|I thought so.
+IRR|i|throw – threw – thrown|โยน|He threw it.
+IRR|i|understand – understood – understood|เข้าใจ|I understood.
+IRR|i|wake – woke – woken|ตื่น|I woke at six.
+IRR|i|wear – wore – worn|สวมใส่|She wore a hat.
+IRR|i|win – won – won|ชนะ|We won.
+IRR|i|write – wrote – written|เขียน|He wrote a book.
+IRR|i|break – broke – broken|ทำแตก หัก|It was broken.
+IRR|i|build – built – built|สร้าง|It was built in 1889.
+IRR|i|choose – chose – chosen|เลือก|She chose red.
+IRR|i|cut – cut – cut|ตัด|I had my hair cut.
+IRR|i|bring – brought – brought|นำมา|Bring a pen.

@@ -1,0 +1,2692 @@
+[
+ {
+  "id": "C001",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "bill",
+  "back": "บิล ใบเสร็จค่าอาหาร",
+  "example": "Could we have the bill, please?"
+ },
+ {
+  "id": "C002",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "menu",
+  "back": "เมนูอาหาร",
+  "example": "Can I see the menu?"
+ },
+ {
+  "id": "C003",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "starter",
+  "back": "อาหารเรียกน้ำย่อย",
+  "example": "I'll have soup as a starter."
+ },
+ {
+  "id": "C004",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "main course",
+  "back": "จานหลัก",
+  "example": "The main course was fish."
+ },
+ {
+  "id": "C005",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "dessert",
+  "back": "ของหวาน",
+  "example": "We shared a chocolate dessert."
+ },
+ {
+  "id": "C006",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "waiter",
+  "back": "พนักงานเสิร์ฟ",
+  "example": "The waiter brought our drinks."
+ },
+ {
+  "id": "C007",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "chef",
+  "back": "เชฟ พ่อครัว",
+  "example": "The chef came out to say hello."
+ },
+ {
+  "id": "C008",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tip",
+  "back": "ทิป",
+  "example": "We left a 10% tip."
+ },
+ {
+  "id": "C009",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "service charge",
+  "back": "ค่าบริการ",
+  "example": "A 12% service charge is included."
+ },
+ {
+  "id": "C010",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "reservation",
+  "back": "การจองโต๊ะ",
+  "example": "I have a reservation for four."
+ },
+ {
+  "id": "C011",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "napkin",
+  "back": "ผ้า/กระดาษเช็ดปาก",
+  "example": "Put your napkin on your lap."
+ },
+ {
+  "id": "C012",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tablecloth",
+  "back": "ผ้าปูโต๊ะ",
+  "example": "The tablecloth was white."
+ },
+ {
+  "id": "C013",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "plate",
+  "back": "จาน",
+  "example": "He put the food on a plate."
+ },
+ {
+  "id": "C014",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "fork",
+  "back": "ส้อม",
+  "example": "Use a fork and knife."
+ },
+ {
+  "id": "C015",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "spoon",
+  "back": "ช้อน",
+  "example": "A spoon for the soup, please."
+ },
+ {
+  "id": "C016",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "glass",
+  "back": "แก้ว",
+  "example": "She filled my glass with water."
+ },
+ {
+  "id": "C017",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "jug",
+  "back": "เหยือก",
+  "example": "A jug of water, please."
+ },
+ {
+  "id": "C018",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "candle",
+  "back": "เทียน",
+  "example": "There was a candle on every table."
+ },
+ {
+  "id": "C019",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "book a table",
+  "back": "จองโต๊ะ",
+  "example": "I'd like to book a table for Friday."
+ },
+ {
+  "id": "C020",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "order a meal",
+  "back": "สั่งอาหาร",
+  "example": "We ordered a meal for two."
+ },
+ {
+  "id": "C021",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "ask for the bill",
+  "back": "ขอบิล",
+  "example": "Let's ask for the bill."
+ },
+ {
+  "id": "C022",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "pay the bill",
+  "back": "จ่ายบิล",
+  "example": "Who is paying the bill?"
+ },
+ {
+  "id": "C023",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "leave a tip",
+  "back": "ให้ทิป",
+  "example": "Don't forget to leave a tip."
+ },
+ {
+  "id": "C024",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "make a complaint",
+  "back": "ร้องเรียน",
+  "example": "He made a complaint to the manager."
+ },
+ {
+  "id": "C025",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tender",
+  "back": "(เนื้อ) นุ่ม",
+  "example": "The steak was very tender."
+ },
+ {
+  "id": "C026",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "bland",
+  "back": "จืดชืด",
+  "example": "The soup was bland."
+ },
+ {
+  "id": "C027",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "spicy",
+  "back": "เผ็ด",
+  "example": "I can't eat very spicy food."
+ },
+ {
+  "id": "C028",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "raw",
+  "back": "ดิบ",
+  "example": "The chicken was still raw."
+ },
+ {
+  "id": "C029",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "packed",
+  "back": "แน่นขนัด",
+  "example": "The restaurant was packed."
+ },
+ {
+  "id": "C042",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "drill",
+  "back": "สว่าน",
+  "example": "He used a drill to make a hole."
+ },
+ {
+  "id": "C043",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "hammer",
+  "back": "ค้อน",
+  "example": "Pass me the hammer."
+ },
+ {
+  "id": "C044",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "screwdriver",
+  "back": "ไขควง",
+  "example": "I need a screwdriver."
+ },
+ {
+  "id": "C045",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "saw",
+  "back": "เลื่อย",
+  "example": "Use a saw to cut the wood."
+ },
+ {
+  "id": "C046",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "ladder",
+  "back": "บันได",
+  "example": "He climbed the ladder."
+ },
+ {
+  "id": "C047",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "spanner",
+  "back": "ประแจ",
+  "example": "Tighten the nut with a spanner."
+ },
+ {
+  "id": "C048",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "pliers",
+  "back": "คีม",
+  "example": "Hold it with pliers."
+ },
+ {
+  "id": "C049",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "paintbrush",
+  "back": "พู่กัน แปรงทาสี",
+  "example": "She cleaned the paintbrush."
+ },
+ {
+  "id": "C050",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "torch",
+  "back": "ไฟฉาย",
+  "example": "Take a torch. It's dark."
+ },
+ {
+  "id": "C051",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "plug",
+  "back": "ปลั๊ก",
+  "example": "Pull out the plug."
+ },
+ {
+  "id": "C052",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "fuse",
+  "back": "ฟิวส์",
+  "example": "The fuse has blown."
+ },
+ {
+  "id": "C053",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "glue",
+  "back": "กาว",
+  "example": "Use glue to stick it."
+ },
+ {
+  "id": "C054",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "nail",
+  "back": "ตะปู",
+  "example": "He hit the nail with a hammer."
+ },
+ {
+  "id": "C055",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "screw",
+  "back": "สกรู",
+  "example": "Turn the screw."
+ },
+ {
+  "id": "C056",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tap",
+  "back": "ก๊อกน้ำ",
+  "example": "The tap is dripping."
+ },
+ {
+  "id": "C057",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "plumber",
+  "back": "ช่างประปา",
+  "example": "We called a plumber."
+ },
+ {
+  "id": "C058",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "electrician",
+  "back": "ช่างไฟ",
+  "example": "The electrician fixed the wiring."
+ },
+ {
+  "id": "C059",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "put up (a shelf)",
+  "back": "ติดตั้ง",
+  "example": "He put up a shelf."
+ },
+ {
+  "id": "C060",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "take down",
+  "back": "ถอดลง รื้อออก",
+  "example": "Take down the curtains."
+ },
+ {
+  "id": "C061",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "break down",
+  "back": "(เครื่อง) เสีย",
+  "example": "My car broke down."
+ },
+ {
+  "id": "C062",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "do it yourself (DIY)",
+  "back": "ทำเอง ซ่อมเอง",
+  "example": "I love DIY."
+ },
+ {
+  "id": "C063",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "fix a leak",
+  "back": "ซ่อมรอยรั่ว",
+  "example": "He fixed the leak."
+ },
+ {
+  "id": "C064",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "change a light bulb",
+  "back": "เปลี่ยนหลอดไฟ",
+  "example": "Can you change the light bulb?"
+ },
+ {
+  "id": "C076",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "withdraw",
+  "back": "ถอนเงิน",
+  "example": "I withdrew £50."
+ },
+ {
+  "id": "C077",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "deposit",
+  "back": "ฝากเงิน",
+  "example": "He deposited a cheque."
+ },
+ {
+  "id": "C078",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "PIN",
+  "back": "รหัสบัตร",
+  "example": "Enter your PIN."
+ },
+ {
+  "id": "C079",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "balance",
+  "back": "ยอดเงินคงเหลือ",
+  "example": "Check your balance."
+ },
+ {
+  "id": "C080",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "receipt",
+  "back": "ใบเสร็จ",
+  "example": "Take your receipt."
+ },
+ {
+  "id": "C081",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "cash machine / ATM",
+  "back": "ตู้เอทีเอ็ม",
+  "example": "There's an ATM near here."
+ },
+ {
+  "id": "C082",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "overdraft",
+  "back": "การเบิกเงินเกินบัญชี",
+  "example": "I'm in my overdraft."
+ },
+ {
+  "id": "C083",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "loan",
+  "back": "เงินกู้",
+  "example": "She took out a loan."
+ },
+ {
+  "id": "C084",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "interest",
+  "back": "ดอกเบี้ย",
+  "example": "The bank pays 2% interest."
+ },
+ {
+  "id": "C085",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "savings",
+  "back": "เงินออม",
+  "example": "He has some savings."
+ },
+ {
+  "id": "C086",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "donate",
+  "back": "บริจาค",
+  "example": "They donate to charity."
+ },
+ {
+  "id": "C087",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "insert your card",
+  "back": "เสียบบัตร",
+  "example": "Insert your card."
+ },
+ {
+  "id": "C088",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "take out money",
+  "back": "ถอนเงิน",
+  "example": "I took out €100."
+ },
+ {
+  "id": "C089",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "pay off a loan",
+  "back": "ผ่อนหนี้หมด",
+  "example": "He paid off his loan."
+ },
+ {
+  "id": "C090",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "take out",
+  "back": "ถอนเงิน / เอาออก",
+  "example": "Take out some cash."
+ },
+ {
+  "id": "C091",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "pay back",
+  "back": "คืนเงิน",
+  "example": "I'll pay you back on Friday."
+ },
+ {
+  "id": "C092",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "run out of",
+  "back": "หมด",
+  "example": "We ran out of cash."
+ },
+ {
+  "id": "C093",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "save up",
+  "back": "เก็บเงิน",
+  "example": "I'm saving up for a car."
+ },
+ {
+  "id": "C094",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "cut down on",
+  "back": "ลด",
+  "example": "Cut down on spending."
+ },
+ {
+  "id": "C095",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "pick up (someone)",
+  "back": "ไปรับ",
+  "example": "I'll pick you up at six."
+ },
+ {
+  "id": "C096",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "turn down",
+  "back": "ลดเสียง / ปฏิเสธ",
+  "example": "Turn down the music."
+ },
+ {
+  "id": "C097",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "turn up",
+  "back": "เพิ่มเสียง / ปรากฏตัว",
+  "example": "Turn up the volume."
+ },
+ {
+  "id": "C098",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "switch off",
+  "back": "ปิด",
+  "example": "Switch off the light."
+ },
+ {
+  "id": "C099",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "look after",
+  "back": "ดูแล",
+  "example": "Look after your sister."
+ },
+ {
+  "id": "C100",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "look for",
+  "back": "มองหา",
+  "example": "I'm looking for my keys."
+ },
+ {
+  "id": "C101",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "give up",
+  "back": "เลิก ยอมแพ้",
+  "example": "He gave up smoking."
+ },
+ {
+  "id": "C102",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "fill in",
+  "back": "กรอก (แบบฟอร์ม)",
+  "example": "Fill in this form."
+ },
+ {
+  "id": "C103",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "take off",
+  "back": "(เครื่องบิน) ขึ้น / ถอด",
+  "example": "The plane took off."
+ },
+ {
+  "id": "C104",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "call off",
+  "back": "ยกเลิก",
+  "example": "The match was called off."
+ },
+ {
+  "id": "C105",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "get on with",
+  "back": "เข้ากันได้",
+  "example": "I get on with my boss."
+ },
+ {
+  "id": "C106",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "sort out",
+  "back": "จัดการ คัดแยก",
+  "example": "Let's sort it out."
+ },
+ {
+  "id": "C113",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "audience",
+  "back": "ผู้ชม",
+  "example": "The audience clapped."
+ },
+ {
+  "id": "C114",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "cast",
+  "back": "นักแสดงทั้งหมด",
+  "example": "The cast bowed."
+ },
+ {
+  "id": "C115",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "stage",
+  "back": "เวที",
+  "example": "Actors on stage."
+ },
+ {
+  "id": "C116",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "interval",
+  "back": "ช่วงพักครึ่ง",
+  "example": "We had a drink in the interval."
+ },
+ {
+  "id": "C117",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "encore",
+  "back": "เล่นเพิ่ม",
+  "example": "The band played an encore."
+ },
+ {
+  "id": "C118",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "rehearsal",
+  "back": "การซ้อม",
+  "example": "There's a rehearsal today."
+ },
+ {
+  "id": "C119",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "review",
+  "back": "บทวิจารณ์",
+  "example": "The review was good."
+ },
+ {
+  "id": "C120",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "plot",
+  "back": "เนื้อเรื่อง",
+  "example": "The plot was exciting."
+ },
+ {
+  "id": "C121",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "conductor",
+  "back": "วาทยกร",
+  "example": "The conductor lifted her arms."
+ },
+ {
+  "id": "C122",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "orchestra",
+  "back": "วงออร์เคสตรา",
+  "example": "A large orchestra."
+ },
+ {
+  "id": "C123",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "book tickets",
+  "back": "จองตั๋ว",
+  "example": "Book tickets online."
+ },
+ {
+  "id": "C124",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "sold out",
+  "back": "ตั๋วหมด",
+  "example": "It was sold out."
+ },
+ {
+  "id": "C125",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "front row",
+  "back": "แถวหน้า",
+  "example": "We sat in the front row."
+ },
+ {
+  "id": "C126",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "live music",
+  "back": "ดนตรีสด",
+  "example": "They play live music."
+ },
+ {
+  "id": "C147",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "diet",
+  "back": "อาหารที่กิน / การควบคุมอาหาร",
+  "example": "a healthy diet"
+ },
+ {
+  "id": "C148",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "exercise",
+  "back": "ออกกำลังกาย",
+  "example": "Exercise helps."
+ },
+ {
+  "id": "C149",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "gym",
+  "back": "ยิม",
+  "example": "I go to the gym."
+ },
+ {
+  "id": "C150",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "fit",
+  "back": "แข็งแรง",
+  "example": "He's fit."
+ },
+ {
+  "id": "C151",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "stress",
+  "back": "ความเครียด",
+  "example": "reduce stress"
+ },
+ {
+  "id": "C152",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "massage",
+  "back": "นวด",
+  "example": "a foot massage"
+ },
+ {
+  "id": "C153",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "manicure",
+  "back": "ทำเล็บมือ",
+  "example": "She had a manicure."
+ },
+ {
+  "id": "C154",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "facial",
+  "back": "ทำหน้า",
+  "example": "a relaxing facial"
+ },
+ {
+  "id": "C155",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "haircut",
+  "back": "ตัดผม",
+  "example": "I need a haircut."
+ },
+ {
+  "id": "C156",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "dye",
+  "back": "ย้อม",
+  "example": "She dyed her hair."
+ },
+ {
+  "id": "C157",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "sun cream",
+  "back": "ครีมกันแดด",
+  "example": "Use sun cream."
+ },
+ {
+  "id": "C158",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "check-up",
+  "back": "ตรวจสุขภาพ",
+  "example": "a dental check-up"
+ },
+ {
+  "id": "C159",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "spa",
+  "back": "สปา",
+  "example": "a weekend at a spa"
+ },
+ {
+  "id": "C160",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "on a diet",
+  "back": "กำลังคุมอาหาร",
+  "example": "I'm on a diet."
+ },
+ {
+  "id": "C161",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "put on weight",
+  "back": "น้ำหนักขึ้น",
+  "example": "I put on weight."
+ },
+ {
+  "id": "C162",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "lose weight",
+  "back": "ลดน้ำหนัก",
+  "example": "She lost weight."
+ },
+ {
+  "id": "C163",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "stay in shape",
+  "back": "รักษารูปร่าง",
+  "example": "He stays in shape."
+ },
+ {
+  "id": "C164",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "have a massage",
+  "back": "ไปนวด",
+  "example": "I had a massage."
+ },
+ {
+  "id": "C165",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "make an appointment",
+  "back": "นัดหมาย",
+  "example": "Make an appointment."
+ },
+ {
+  "id": "C166",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "warm up",
+  "back": "วอร์มอัพ",
+  "example": "Warm up first."
+ },
+ {
+  "id": "C167",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "work out",
+  "back": "ออกกำลังกาย",
+  "example": "He works out daily."
+ },
+ {
+  "id": "C168",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "cut down on",
+  "back": "ลด",
+  "example": "Cut down on sugar."
+ },
+ {
+  "id": "C169",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "phrasal",
+  "tag": "p",
+  "front": "give up (smoking)",
+  "back": "เลิก",
+  "example": "He gave up smoking."
+ },
+ {
+  "id": "C182",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "battle",
+  "back": "ยุทธการ การสู้รบ",
+  "example": "the Battle of Hastings"
+ },
+ {
+  "id": "C183",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "war",
+  "back": "สงคราม",
+  "example": "a long war"
+ },
+ {
+  "id": "C184",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "army",
+  "back": "กองทัพ",
+  "example": "a huge army"
+ },
+ {
+  "id": "C185",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "soldier",
+  "back": "ทหาร",
+  "example": "a brave soldier"
+ },
+ {
+  "id": "C186",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "general",
+  "back": "นายพล",
+  "example": "The general led the army."
+ },
+ {
+  "id": "C187",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "enemy",
+  "back": "ศัตรู",
+  "example": "The enemy attacked."
+ },
+ {
+  "id": "C188",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "siege",
+  "back": "การล้อมเมือง",
+  "example": "a long siege"
+ },
+ {
+  "id": "C189",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "treaty",
+  "back": "สนธิสัญญา",
+  "example": "a peace treaty"
+ },
+ {
+  "id": "C190",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "castle",
+  "back": "ปราสาท",
+  "example": "an old castle"
+ },
+ {
+  "id": "C191",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "palace",
+  "back": "พระราชวัง",
+  "example": "a royal palace"
+ },
+ {
+  "id": "C192",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "cathedral",
+  "back": "วิหารใหญ่",
+  "example": "St Paul's Cathedral"
+ },
+ {
+  "id": "C193",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tower",
+  "back": "หอคอย",
+  "example": "the Tower of London"
+ },
+ {
+  "id": "C194",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "landmark",
+  "back": "สถานที่สำคัญ",
+  "example": "a famous landmark"
+ },
+ {
+  "id": "C195",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "ruins",
+  "back": "ซากปรักหักพัง",
+  "example": "the ruins of a temple"
+ },
+ {
+  "id": "C196",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "wall",
+  "back": "กำแพง",
+  "example": "thick stone walls"
+ },
+ {
+  "id": "C197",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "win a battle",
+  "back": "ชนะการสู้รบ",
+  "example": "They won the battle."
+ },
+ {
+  "id": "C198",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "lose a war",
+  "back": "แพ้สงคราม",
+  "example": "They lost the war."
+ },
+ {
+  "id": "C199",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "restore a building",
+  "back": "บูรณะอาคาร",
+  "example": "restore the palace"
+ },
+ {
+  "id": "C200",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "invade a country",
+  "back": "บุกประเทศ",
+  "example": "They invaded the country."
+ },
+ {
+  "id": "C201",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "surrender",
+  "back": "ยอมแพ้",
+  "example": "The army surrendered."
+ },
+ {
+  "id": "C202",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "capture",
+  "back": "ยึด จับ",
+  "example": "They captured the castle."
+ },
+ {
+  "id": "C203",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "destroy",
+  "back": "ทำลาย",
+  "example": "The fire destroyed the city."
+ },
+ {
+  "id": "C218",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "word building",
+  "back": "การสร้างคำ",
+  "example": "happy → happiness"
+ },
+ {
+  "id": "C219",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "prefix",
+  "back": "คำนำหน้า",
+  "example": "un-, dis-, im-"
+ },
+ {
+  "id": "C220",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "suffix",
+  "back": "คำลงท้าย",
+  "example": "-ness, -tion"
+ },
+ {
+  "id": "C221",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "ability",
+  "back": "ความสามารถ",
+  "example": "Her ability is amazing."
+ },
+ {
+  "id": "C222",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "discussion",
+  "back": "การอภิปราย",
+  "example": "a long discussion"
+ },
+ {
+  "id": "C223",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "disagreement",
+  "back": "ความไม่เห็นด้วย",
+  "example": "a disagreement"
+ },
+ {
+  "id": "C224",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "construction",
+  "back": "การก่อสร้าง",
+  "example": "the construction of a bridge"
+ },
+ {
+  "id": "C225",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "distance",
+  "back": "ระยะทาง",
+  "example": "a long distance"
+ },
+ {
+  "id": "C226",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "anger",
+  "back": "ความโกรธ",
+  "example": "He shouted in anger."
+ },
+ {
+  "id": "C227",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "successful",
+  "back": "ประสบความสำเร็จ",
+  "example": "a successful business"
+ },
+ {
+  "id": "C228",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "helpful",
+  "back": "ช่วยเหลือดี",
+  "example": "a helpful neighbour"
+ },
+ {
+  "id": "C229",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "careful",
+  "back": "ระมัดระวัง",
+  "example": "Be careful!"
+ },
+ {
+  "id": "C230",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "illegal",
+  "back": "ผิดกฎหมาย",
+  "example": "It's illegal to park."
+ },
+ {
+  "id": "C231",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "unsafe",
+  "back": "ไม่ปลอดภัย",
+  "example": "an unsafe road"
+ },
+ {
+  "id": "C232",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "impossible",
+  "back": "เป็นไปไม่ได้",
+  "example": "an impossible task"
+ },
+ {
+  "id": "C233",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "impolite",
+  "back": "ไม่สุภาพ",
+  "example": "It's impolite to shout."
+ },
+ {
+  "id": "C234",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "dishonest",
+  "back": "ไม่ซื่อสัตย์",
+  "example": "a dishonest man"
+ },
+ {
+  "id": "C252",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "groom",
+  "back": "เจ้าบ่าว",
+  "example": "The groom wore a suit."
+ },
+ {
+  "id": "C253",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "bride",
+  "back": "เจ้าสาว",
+  "example": "The bride wore white."
+ },
+ {
+  "id": "C254",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "best man",
+  "back": "เพื่อนเจ้าบ่าว",
+  "example": "The best man gave a speech."
+ },
+ {
+  "id": "C255",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "bridesmaid",
+  "back": "เพื่อนเจ้าสาว",
+  "example": "She was a bridesmaid."
+ },
+ {
+  "id": "C256",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "guest",
+  "back": "แขก",
+  "example": "There were 100 guests."
+ },
+ {
+  "id": "C257",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "ceremony",
+  "back": "พิธี",
+  "example": "a short ceremony"
+ },
+ {
+  "id": "C258",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "reception",
+  "back": "งานเลี้ยงรับรอง",
+  "example": "The reception was at a hotel."
+ },
+ {
+  "id": "C259",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "honeymoon",
+  "back": "ฮันนีมูน",
+  "example": "on honeymoon"
+ },
+ {
+  "id": "C260",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "anniversary",
+  "back": "วันครบรอบ",
+  "example": "our tenth anniversary"
+ },
+ {
+  "id": "C261",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "engagement",
+  "back": "การหมั้น",
+  "example": "an engagement ring"
+ },
+ {
+  "id": "C262",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "veil",
+  "back": "ผ้าคลุมหน้า",
+  "example": "a white veil"
+ },
+ {
+  "id": "C263",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "confetti",
+  "back": "กระดาษสีโปรย",
+  "example": "They threw confetti."
+ },
+ {
+  "id": "C264",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "wedding cake",
+  "back": "เค้กแต่งงาน",
+  "example": "a three-tier cake"
+ },
+ {
+  "id": "C265",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "invitation",
+  "back": "บัตรเชิญ",
+  "example": "a wedding invitation"
+ },
+ {
+  "id": "C266",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "get married",
+  "back": "แต่งงาน",
+  "example": "They got married in June."
+ },
+ {
+  "id": "C267",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "get engaged",
+  "back": "หมั้น",
+  "example": "They got engaged."
+ },
+ {
+  "id": "C268",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "propose to someone",
+  "back": "ขอแต่งงาน",
+  "example": "He proposed to her."
+ },
+ {
+  "id": "C269",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "go on honeymoon",
+  "back": "ไปฮันนีมูน",
+  "example": "They went on honeymoon."
+ },
+ {
+  "id": "C270",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "get divorced",
+  "back": "หย่า",
+  "example": "They got divorced."
+ },
+ {
+  "id": "C286",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "bucket",
+  "back": "ถัง",
+  "example": "Fill the bucket."
+ },
+ {
+  "id": "C287",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "mop",
+  "back": "ไม้ถูพื้น",
+  "example": "Use a mop."
+ },
+ {
+  "id": "C288",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "sandpaper",
+  "back": "กระดาษทราย",
+  "example": "Rub it with sandpaper."
+ },
+ {
+  "id": "C289",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "tape",
+  "back": "เทป",
+  "example": "Stick it with tape."
+ },
+ {
+  "id": "C290",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "vocab",
+  "tag": "c",
+  "front": "do the decorating",
+  "back": "ตกแต่งบ้าน/ทาสี",
+  "example": "We did the decorating ourselves."
+ },
+ {
+  "id": "C292",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "credit card",
+  "back": "บัตรเครดิต",
+  "example": "Pay by credit card."
+ },
+ {
+  "id": "C293",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "cheque",
+  "back": "เช็ค",
+  "example": "a cheque for £50"
+ },
+ {
+  "id": "C294",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "owe",
+  "back": "เป็นหนี้",
+  "example": "I owe you £5."
+ },
+ {
+  "id": "C295",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "actor",
+  "back": "นักแสดง",
+  "example": "a famous actor"
+ },
+ {
+  "id": "C296",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "audition",
+  "back": "ทดสอบบท",
+  "example": "She auditioned for the part."
+ },
+ {
+  "id": "C297",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "scene",
+  "back": "ฉาก",
+  "example": "the last scene"
+ },
+ {
+  "id": "C298",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "script",
+  "back": "บทละคร",
+  "example": "Learn your script."
+ },
+ {
+  "id": "C299",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "applaud",
+  "back": "ปรบมือ",
+  "example": "The crowd applauded."
+ },
+ {
+  "id": "C300",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "performance",
+  "back": "การแสดง",
+  "example": "a great performance"
+ },
+ {
+  "id": "C301",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "workout",
+  "back": "การออกกำลังกาย",
+  "example": "a hard workout"
+ },
+ {
+  "id": "C302",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "personal trainer",
+  "back": "เทรนเนอร์ส่วนตัว",
+  "example": "a personal trainer"
+ },
+ {
+  "id": "C303",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "healthy",
+  "back": "ดีต่อสุขภาพ",
+  "example": "healthy food"
+ },
+ {
+  "id": "C304",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "relax",
+  "back": "ผ่อนคลาย",
+  "example": "Relax in a hot bath."
+ },
+ {
+  "id": "C305",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "treat yourself",
+  "back": "ให้รางวัลตัวเอง",
+  "example": "Treat yourself to a cake."
+ },
+ {
+  "id": "C306",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "invade",
+  "back": "บุกรุก",
+  "example": "They invaded in 1066."
+ },
+ {
+  "id": "C307",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "historic",
+  "back": "มีความสำคัญทางประวัติศาสตร์",
+  "example": "a historic building"
+ },
+ {
+  "id": "C308",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "king / queen",
+  "back": "กษัตริย์ / ราชินี",
+  "example": "the king died"
+ },
+ {
+  "id": "C309",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "fortress",
+  "back": "ป้อมปราการ",
+  "example": "a stone fortress"
+ },
+ {
+  "id": "C310",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "happiness",
+  "back": "ความสุข",
+  "example": "Money can't buy happiness."
+ },
+ {
+  "id": "C311",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "kindness",
+  "back": "ความใจดี",
+  "example": "Thank you for your kindness."
+ },
+ {
+  "id": "C312",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "decision",
+  "back": "การตัดสินใจ",
+  "example": "It was a hard decision."
+ },
+ {
+  "id": "C313",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "useful",
+  "back": "มีประโยชน์",
+  "example": "a useful tip"
+ },
+ {
+  "id": "C314",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "dangerous",
+  "back": "อันตราย",
+  "example": "a dangerous road"
+ },
+ {
+  "id": "C315",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "disagree",
+  "back": "ไม่เห็นด้วย",
+  "example": "I disagree with you."
+ },
+ {
+  "id": "C316",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "marriage",
+  "back": "การแต่งงาน",
+  "example": "a happy marriage"
+ },
+ {
+  "id": "C317",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "wedding ring",
+  "back": "แหวนแต่งงาน",
+  "example": "a gold wedding ring"
+ },
+ {
+  "id": "C318",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "speech",
+  "back": "สุนทรพจน์",
+  "example": "The best man gave a speech."
+ },
+ {
+  "id": "C319",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "propose",
+  "back": "ขอแต่งงาน",
+  "example": "He proposed on the beach."
+ },
+ {
+  "id": "C320",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "divorce",
+  "back": "หย่า / การหย่า",
+  "example": "They got a divorce."
+ },
+ {
+  "id": "C321",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "vocab",
+  "tag": "v",
+  "front": "newlyweds",
+  "back": "คู่บ่าวสาวใหม่",
+  "example": "The newlyweds smiled."
+ },
+ {
+  "id": "C322",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "be – was/were – been",
+  "back": "เป็น อยู่ คือ",
+  "example": "She has been ill."
+ },
+ {
+  "id": "C323",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "buy – bought – bought",
+  "back": "ซื้อ",
+  "example": "I bought a book."
+ },
+ {
+  "id": "C324",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "catch – caught – caught",
+  "back": "จับ ทัน",
+  "example": "He caught the bus."
+ },
+ {
+  "id": "C325",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "come – came – come",
+  "back": "มา",
+  "example": "They came late."
+ },
+ {
+  "id": "C326",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "do – did – done",
+  "back": "ทำ",
+  "example": "I have done it."
+ },
+ {
+  "id": "C327",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "drink – drank – drunk",
+  "back": "ดื่ม",
+  "example": "She drank water."
+ },
+ {
+  "id": "C328",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "drive – drove – driven",
+  "back": "ขับ",
+  "example": "He drove home."
+ },
+ {
+  "id": "C329",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "eat – ate – eaten",
+  "back": "กิน",
+  "example": "We had eaten."
+ },
+ {
+  "id": "C330",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "fall – fell – fallen",
+  "back": "ล้ม ตก",
+  "example": "She fell off."
+ },
+ {
+  "id": "C331",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "feel – felt – felt",
+  "back": "รู้สึก",
+  "example": "I felt tired."
+ },
+ {
+  "id": "C332",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "find – found – found",
+  "back": "พบ",
+  "example": "I found my keys."
+ },
+ {
+  "id": "C333",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "forget – forgot – forgotten",
+  "back": "ลืม",
+  "example": "I forgot it."
+ },
+ {
+  "id": "C334",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "get – got – got",
+  "back": "ได้ รับ",
+  "example": "He got a letter."
+ },
+ {
+  "id": "C335",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "give – gave – given",
+  "back": "ให้",
+  "example": "She gave him a gift."
+ },
+ {
+  "id": "C336",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "go – went – gone",
+  "back": "ไป",
+  "example": "They had gone."
+ },
+ {
+  "id": "C337",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "have – had – had",
+  "back": "มี",
+  "example": "I had a car."
+ },
+ {
+  "id": "C338",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "hear – heard – heard",
+  "back": "ได้ยิน",
+  "example": "I heard a noise."
+ },
+ {
+  "id": "C339",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "hold – held – held",
+  "back": "ถือ จัด",
+  "example": "They held a party."
+ },
+ {
+  "id": "C340",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "keep – kept – kept",
+  "back": "เก็บ ให้คงอยู่",
+  "example": "I kept it."
+ },
+ {
+  "id": "C341",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "know – knew – known",
+  "back": "รู้ จัก",
+  "example": "I knew him."
+ },
+ {
+  "id": "C342",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "leave – left – left",
+  "back": "ออกไป ทิ้งไว้",
+  "example": "He left early."
+ },
+ {
+  "id": "C343",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "lend – lent – lent",
+  "back": "ให้ยืม",
+  "example": "I lent him €10."
+ },
+ {
+  "id": "C344",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "lose – lost – lost",
+  "back": "ทำหาย แพ้",
+  "example": "We lost the game."
+ },
+ {
+  "id": "C345",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "make – made – made",
+  "back": "ทำ สร้าง",
+  "example": "She made a cake."
+ },
+ {
+  "id": "C346",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "meet – met – met",
+  "back": "พบ",
+  "example": "We met in 2020."
+ },
+ {
+  "id": "C347",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "pay – paid – paid",
+  "back": "จ่าย",
+  "example": "I paid the bill."
+ },
+ {
+  "id": "C348",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "put – put – put",
+  "back": "วาง",
+  "example": "He put it down."
+ },
+ {
+  "id": "C349",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "read – read – read (ออกเสียง red)",
+  "back": "อ่าน",
+  "example": "I read it yesterday."
+ },
+ {
+  "id": "C350",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "ride – rode – ridden",
+  "back": "ขี่",
+  "example": "She rode a horse."
+ },
+ {
+  "id": "C351",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "run – ran – run",
+  "back": "วิ่ง",
+  "example": "He ran home."
+ },
+ {
+  "id": "C352",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "say – said – said",
+  "back": "พูด",
+  "example": "She said hello."
+ },
+ {
+  "id": "C353",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "see – saw – seen",
+  "back": "เห็น",
+  "example": "I had seen him."
+ },
+ {
+  "id": "C354",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "sell – sold – sold",
+  "back": "ขาย",
+  "example": "They sold the house."
+ },
+ {
+  "id": "C355",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "send – sent – sent",
+  "back": "ส่ง",
+  "example": "I sent a letter."
+ },
+ {
+  "id": "C356",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "sing – sang – sung",
+  "back": "ร้องเพลง",
+  "example": "She sang well."
+ },
+ {
+  "id": "C357",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "sit – sat – sat",
+  "back": "นั่ง",
+  "example": "He sat down."
+ },
+ {
+  "id": "C358",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "sleep – slept – slept",
+  "back": "นอน",
+  "example": "I slept badly."
+ },
+ {
+  "id": "C359",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "speak – spoke – spoken",
+  "back": "พูด",
+  "example": "He spoke slowly."
+ },
+ {
+  "id": "C360",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "spend – spent – spent",
+  "back": "ใช้ (เงิน เวลา)",
+  "example": "I spent £20."
+ },
+ {
+  "id": "C361",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "steal – stole – stolen",
+  "back": "ขโมย",
+  "example": "My bike was stolen."
+ },
+ {
+  "id": "C362",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "swim – swam – swum",
+  "back": "ว่ายน้ำ",
+  "example": "She swam fast."
+ },
+ {
+  "id": "C363",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "take – took – taken",
+  "back": "เอา พา",
+  "example": "It took an hour."
+ },
+ {
+  "id": "C364",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "teach – taught – taught",
+  "back": "สอน",
+  "example": "He taught me."
+ },
+ {
+  "id": "C365",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "tell – told – told",
+  "back": "บอก",
+  "example": "She told me."
+ },
+ {
+  "id": "C366",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "think – thought – thought",
+  "back": "คิด",
+  "example": "I thought so."
+ },
+ {
+  "id": "C367",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "throw – threw – thrown",
+  "back": "โยน",
+  "example": "He threw it."
+ },
+ {
+  "id": "C368",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "understand – understood – understood",
+  "back": "เข้าใจ",
+  "example": "I understood."
+ },
+ {
+  "id": "C369",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "wake – woke – woken",
+  "back": "ตื่น",
+  "example": "I woke at six."
+ },
+ {
+  "id": "C370",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "wear – wore – worn",
+  "back": "สวมใส่",
+  "example": "She wore a hat."
+ },
+ {
+  "id": "C371",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "win – won – won",
+  "back": "ชนะ",
+  "example": "We won."
+ },
+ {
+  "id": "C372",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "write – wrote – written",
+  "back": "เขียน",
+  "example": "He wrote a book."
+ },
+ {
+  "id": "C373",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "break – broke – broken",
+  "back": "ทำแตก หัก",
+  "example": "It was broken."
+ },
+ {
+  "id": "C374",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "build – built – built",
+  "back": "สร้าง",
+  "example": "It was built in 1889."
+ },
+ {
+  "id": "C375",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "choose – chose – chosen",
+  "back": "เลือก",
+  "example": "She chose red."
+ },
+ {
+  "id": "C376",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "cut – cut – cut",
+  "back": "ตัด",
+  "example": "I had my hair cut."
+ },
+ {
+  "id": "C377",
+  "lesson": "IRR",
+  "unit": 0,
+  "kind": "irregular",
+  "tag": "i",
+  "front": "bring – brought – brought",
+  "back": "นำมา",
+  "example": "Bring a pen."
+ }
+]

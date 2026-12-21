@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "C030",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "have to + V1 (ใช้เมื่อไหร่)",
+  "back": "ต้องทำ เพราะกฎ/สถานการณ์บังคับ",
+  "example": "You have to wear a seat belt."
+ },
+ {
+  "id": "C031",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "don't have to + V1",
+  "back": "ไม่จำเป็นต้อง (ทำก็ได้ไม่ทำก็ได้)",
+  "example": "You don't have to pay. It's free."
+ },
+ {
+  "id": "C032",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "mustn't + V1",
+  "back": "ห้ามทำ",
+  "example": "You mustn't park here."
+ },
+ {
+  "id": "C033",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "should / ought to + V1",
+  "back": "ควรทำ (คำแนะนำ)",
+  "example": "You should see a doctor."
+ },
+ {
+  "id": "C034",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "อดีตของ have to / must",
+  "back": "had to (must ไม่มีรูปอดีต)",
+  "example": "I had to leave early."
+ },
+ {
+  "id": "C035",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ถามด้วย have to",
+  "back": "Do/Does + ประธาน + have to + V1?",
+  "example": "Do you have to work tonight?"
+ },
+ {
+  "id": "C036",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "needn't + V1",
+  "back": "ไม่จำเป็นต้อง (= don't have to)",
+  "example": "You needn't come."
+ },
+ {
+  "id": "C037",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: don't have to ≠ mustn't",
+  "back": "don't have to = ไม่จำเป็น · mustn't = ห้าม",
+  "example": "You mustn't smoke. / You don't have to smoke."
+ },
+ {
+  "id": "C038",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: modal + to",
+  "back": "must/should/can ไม่มี to ตามหลัง",
+  "example": "You should go. ✗ You should to go."
+ },
+ {
+  "id": "C039",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ประธานเอกพจน์",
+  "back": "he/she/it → has to",
+  "example": "She has to work today."
+ },
+ {
+  "id": "C040",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ought",
+  "back": "ought ต้องตามด้วย to",
+  "example": "You ought to rest. ✗ You ought rest."
+ },
+ {
+  "id": "C041",
+  "lesson": "6A",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: has/have to ปฏิเสธ",
+  "back": "doesn't have to ไม่ใช่ hasn't to",
+  "example": "He doesn't have to wait."
+ },
+ {
+  "id": "C065",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "can = ความสามารถปัจจุบัน",
+  "back": "ทำได้",
+  "example": "I can swim."
+ },
+ {
+  "id": "C066",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "could = ความสามารถในอดีต",
+  "back": "เคยทำได้",
+  "example": "I could swim when I was five."
+ },
+ {
+  "id": "C067",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "be able to ใช้เมื่อ",
+  "back": "ใช้แทน can ในกาลอื่น",
+  "example": "I'll be able to drive next year."
+ },
+ {
+  "id": "C068",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "was/were able to",
+  "back": "ทำสำเร็จครั้งเดียวในอดีต",
+  "example": "He was able to fix it."
+ },
+ {
+  "id": "C069",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "can / can't = อนุญาต",
+  "back": "ขอ/ให้/ห้ามอนุญาต",
+  "example": "You can't park here."
+ },
+ {
+  "id": "C070",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "must be",
+  "back": "เดาว่าใช่แน่ ๆ",
+  "example": "He must be tired."
+ },
+ {
+  "id": "C071",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "can't be",
+  "back": "เดาว่าเป็นไปไม่ได้",
+  "example": "That can't be Tom."
+ },
+ {
+  "id": "C072",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: could (สำเร็จครั้งเดียว)",
+  "back": "ใช้ was able to",
+  "example": "I was able to pass the test."
+ },
+ {
+  "id": "C073",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: can ไม่มีอนาคต",
+  "back": "will be able to",
+  "example": "I will be able to go."
+ },
+ {
+  "id": "C074",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: mustn't ไม่ใช่เดา",
+  "back": "เดาว่าเป็นไปไม่ได้ใช้ can't",
+  "example": "She can't be at home."
+ },
+ {
+  "id": "C075",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: modal + V1",
+  "back": "can + V1 เท่านั้น",
+  "example": "She can swim. ✗ She can swims."
+ },
+ {
+  "id": "C107",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "phrasal verb ไม่มีกรรม",
+  "back": "กรรมไม่มี เช่น break down",
+  "example": "The car broke down."
+ },
+ {
+  "id": "C108",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "phrasal verb แยกได้",
+  "back": "กรรมคั่นกลางได้",
+  "example": "Turn the TV off."
+ },
+ {
+  "id": "C109",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "แยกได้ + สรรพนาม",
+  "back": "สรรพนามต้องคั่นกลาง",
+  "example": "Turn it off. ✗ Turn off it."
+ },
+ {
+  "id": "C110",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "phrasal verb แยกไม่ได้",
+  "back": "กรรมอยู่หลังเสมอ",
+  "example": "Look after him."
+ },
+ {
+  "id": "C111",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: look for/after",
+  "back": "look for = ตามหา · look after = ดูแล",
+  "example": "I look after my dog."
+ },
+ {
+  "id": "C112",
+  "lesson": "7A",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: turn down",
+  "back": "turn down = ลดเสียง/ปฏิเสธ",
+  "example": "He turned down the job."
+ },
+ {
+  "id": "C127",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "enjoy + V-ing",
+  "back": "ชอบทำ",
+  "example": "I enjoy dancing."
+ },
+ {
+  "id": "C128",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "avoid + V-ing",
+  "back": "หลีกเลี่ยง",
+  "example": "Avoid driving at night."
+ },
+ {
+  "id": "C129",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "finish + V-ing",
+  "back": "ทำเสร็จ",
+  "example": "Finish reading."
+ },
+ {
+  "id": "C130",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "suggest + V-ing",
+  "back": "เสนอแนะ",
+  "example": "I suggest going."
+ },
+ {
+  "id": "C131",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "decide + to V1",
+  "back": "ตัดสินใจ",
+  "example": "I decided to leave."
+ },
+ {
+  "id": "C132",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "hope + to V1",
+  "back": "หวังว่า",
+  "example": "I hope to see you."
+ },
+ {
+  "id": "C133",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "want + to V1",
+  "back": "อยาก",
+  "example": "I want to go."
+ },
+ {
+  "id": "C134",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "afford + to V1",
+  "back": "มีเงินพอที่จะ",
+  "example": "I can't afford to buy it."
+ },
+ {
+  "id": "C135",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "promise + to V1",
+  "back": "สัญญาว่า",
+  "example": "She promised to call."
+ },
+ {
+  "id": "C136",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "let + กรรม + V1",
+  "back": "ให้ (อนุญาต)",
+  "example": "Let me help you."
+ },
+ {
+  "id": "C137",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "make + กรรม + V1",
+  "back": "บังคับให้",
+  "example": "She made me wait."
+ },
+ {
+  "id": "C138",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ask + กรรม + to V1",
+  "back": "ขอให้",
+  "example": "He asked me to wait."
+ },
+ {
+  "id": "C139",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "want + กรรม + to V1",
+  "back": "อยากให้",
+  "example": "I want you to come."
+ },
+ {
+  "id": "C140",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "บุพบท + V-ing",
+  "back": "หลัง about/at/of/in ใช้ V-ing",
+  "example": "He's good at singing."
+ },
+ {
+  "id": "C141",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "look forward to + V-ing",
+  "back": "รอคอยที่จะ",
+  "example": "I look forward to seeing you."
+ },
+ {
+  "id": "C142",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "forget to V1 / forget V-ing",
+  "back": "ลืมทำ / ลืมว่าเคยทำ",
+  "example": "I forgot to lock it."
+ },
+ {
+  "id": "C143",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "remember to V1 / V-ing",
+  "back": "จำว่าต้องทำ / จำได้ว่าเคยทำ",
+  "example": "I remember meeting him."
+ },
+ {
+  "id": "C144",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "stop to V1 / stop V-ing",
+  "back": "หยุดเพื่อทำ / เลิกทำ",
+  "example": "He stopped smoking."
+ },
+ {
+  "id": "C145",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: let/make ไม่มี to",
+  "back": "let me go ✗ let me to go",
+  "example": "My dad let me drive."
+ },
+ {
+  "id": "C146",
+  "lesson": "7B",
+  "unit": 7,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: to ตัวสุดท้ายที่เป็นบุพบท",
+  "back": "look forward to + V-ing",
+  "example": "I look forward to meeting you."
+ },
+ {
+  "id": "C170",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "have something done (โครงสร้าง)",
+  "back": "have + กรรม + V3",
+  "example": "I had my hair cut."
+ },
+ {
+  "id": "C171",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "have something done ใช้เมื่อไหร่",
+  "back": "จ้างหรือให้คนอื่นทำให้",
+  "example": "She has her car washed."
+ },
+ {
+  "id": "C172",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ปัจจุบันง่าย",
+  "back": "have/has + กรรม + V3",
+  "example": "I have my eyes tested."
+ },
+ {
+  "id": "C173",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "อดีต",
+  "back": "had + กรรม + V3",
+  "example": "He had his bike repaired."
+ },
+ {
+  "id": "C174",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ปฏิเสธ",
+  "back": "don't/doesn't have + กรรม + V3",
+  "example": "I don't have my nails done."
+ },
+ {
+  "id": "C175",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "คำถาม",
+  "back": "Do/Does ... have + กรรม + V3?",
+  "example": "Do you have your hair dyed?"
+ },
+ {
+  "id": "C176",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ใช้กับเรื่องไม่ดีได้",
+  "back": "เกิดกับเราโดยไม่ตั้งใจ",
+  "example": "He had his phone stolen."
+ },
+ {
+  "id": "C177",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ต่อเนื่อง",
+  "back": "am/is/are having + กรรม + V3",
+  "example": "I'm having my nails done."
+ },
+ {
+  "id": "C178",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ใช้ V3 ไม่ใช่ V1",
+  "back": "have my car repaired ✗ repair",
+  "example": "I had it cut."
+ },
+ {
+  "id": "C179",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: had my hair cut ≠ had cut my hair",
+  "back": "ประโยคหลังคือทำเอง",
+  "example": "I had cut my hair. (ตัดเอง)"
+ },
+ {
+  "id": "C180",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: อย่าใช้ do",
+  "back": "✗ do my hair cut",
+  "example": "I had my hair cut."
+ },
+ {
+  "id": "C181",
+  "lesson": "8A",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: รูป passive",
+  "back": "my hair was cut ≠ have my hair cut",
+  "example": "I had it cut."
+ },
+ {
+  "id": "C204",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive (โครงสร้าง)",
+  "back": "be + V3 (+ by ผู้กระทำ)",
+  "example": "The book was written by Orwell."
+ },
+ {
+  "id": "C205",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive ปัจจุบัน",
+  "back": "am/is/are + V3",
+  "example": "English is spoken here."
+ },
+ {
+  "id": "C206",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive อดีต",
+  "back": "was/were + V3",
+  "example": "The castle was built in 1100."
+ },
+ {
+  "id": "C207",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive อนาคต",
+  "back": "will be + V3",
+  "example": "It will be finished soon."
+ },
+ {
+  "id": "C208",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive present perfect",
+  "back": "has/have been + V3",
+  "example": "It has been repaired."
+ },
+ {
+  "id": "C209",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive กำลังเกิดขึ้น",
+  "back": "am/is/are being + V3",
+  "example": "The road is being repaired."
+ },
+ {
+  "id": "C210",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "passive ใช้เมื่อไหร่",
+  "back": "เน้นผลหรือสิ่งที่ถูกกระทำ ไม่รู้/ไม่สำคัญว่าใครทำ",
+  "example": "My bike was stolen."
+ },
+ {
+  "id": "C211",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "by + ผู้กระทำ",
+  "back": "ใส่เมื่อผู้กระทำสำคัญ",
+  "example": "Hamlet was written by Shakespeare."
+ },
+ {
+  "id": "C212",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ปฏิเสธ passive",
+  "back": "isn't/wasn't/hasn't been + V3",
+  "example": "It wasn't finished."
+ },
+ {
+  "id": "C213",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "คำถาม passive",
+  "back": "Was/Were + กรรม + V3?",
+  "example": "Was it built in 1066?"
+ },
+ {
+  "id": "C214",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ใช้ V3",
+  "back": "was built ✗ was build",
+  "example": "It was built in 1889."
+ },
+ {
+  "id": "C215",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: was/were ตามประธาน",
+  "back": "The castles were built",
+  "example": "The castle was built. / The castles were built."
+ },
+ {
+  "id": "C216",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ไม่ใส่ be",
+  "back": "✗ It built in 1889",
+  "example": "It was built in 1889."
+ },
+ {
+  "id": "C217",
+  "lesson": "8B",
+  "unit": 8,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: active กับ passive",
+  "back": "The dog bit him ≠ He was bitten",
+  "example": "He was bitten by a dog."
+ },
+ {
+  "id": "C235",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported speech: present simple",
+  "back": "→ past simple",
+  "example": "\"I like it.\" → He said he liked it."
+ },
+ {
+  "id": "C236",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported: will",
+  "back": "→ would",
+  "example": "\"I'll go.\" → She said she would go."
+ },
+ {
+  "id": "C237",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported: present perfect",
+  "back": "→ past perfect",
+  "example": "\"I've finished.\" → He said he had finished."
+ },
+ {
+  "id": "C238",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported: can",
+  "back": "→ could",
+  "example": "\"I can swim.\" → She said she could swim."
+ },
+ {
+  "id": "C239",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported: past simple",
+  "back": "→ past perfect",
+  "example": "\"I saw him.\" → She said she had seen him."
+ },
+ {
+  "id": "C240",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported question (wh-)",
+  "back": "ไม่ใช้ do/does + เรียงบอกเล่า",
+  "example": "\"Where do you live?\" → He asked where I lived."
+ },
+ {
+  "id": "C241",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported question (yes/no)",
+  "back": "if / whether",
+  "example": "\"Are you OK?\" → She asked if I was OK."
+ },
+ {
+  "id": "C242",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported command",
+  "back": "tell/ask + กรรม + to V1",
+  "example": "\"Sit down.\" → He told me to sit down."
+ },
+ {
+  "id": "C243",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "reported negative command",
+  "back": "tell + กรรม + not to V1",
+  "example": "\"Don't go.\" → He told me not to go."
+ },
+ {
+  "id": "C244",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "เปลี่ยนคำบอกเวลา",
+  "back": "tomorrow → the next day · yesterday → the day before",
+  "example": "\"Tomorrow\" → the next day"
+ },
+ {
+  "id": "C245",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "เปลี่ยนที่",
+  "back": "here → there · this → that",
+  "example": "\"here\" → there"
+ },
+ {
+  "id": "C246",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "say vs tell",
+  "back": "say (to) ไม่มีกรรมตรง · tell + คน",
+  "example": "He told me. / He said to me."
+ },
+ {
+  "id": "C247",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: tell ต้องมีคน",
+  "back": "✗ He told that ... ✓ He told me that ...",
+  "example": "He told me that he was tired."
+ },
+ {
+  "id": "C248",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ไม่ต้องกลับประธาน",
+  "back": "✗ He asked where did I live",
+  "example": "He asked where I lived."
+ },
+ {
+  "id": "C249",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ตัด ? ออก",
+  "back": "ประโยครายงานไม่มี ? ",
+  "example": "She asked what time it was."
+ },
+ {
+  "id": "C250",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ถอยกาลไม่ถอย",
+  "back": "ไม่ถอยถ้าข้อเท็จจริงยังจริง",
+  "example": "\"The Earth is round.\" → He said it is round."
+ },
+ {
+  "id": "C251",
+  "lesson": "9A",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ask ไม่ใช่ say",
+  "back": "He asked me to ... ไม่ใช่ said me to",
+  "example": "He asked me to wait."
+ },
+ {
+  "id": "C271",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "third conditional (โครงสร้าง)",
+  "back": "If + had + V3, would have + V3",
+  "example": "If I had known, I would have told you."
+ },
+ {
+  "id": "C272",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "third conditional ใช้เมื่อไหร่",
+  "back": "เหตุการณ์ในอดีตที่ไม่เป็นจริง และผลของมัน",
+  "example": "If I had studied, I'd have passed."
+ },
+ {
+  "id": "C273",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ห้าม would ใน if",
+  "back": "✗ If I would have known",
+  "example": "If I had known ..."
+ },
+ {
+  "id": "C274",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ย่อ",
+  "back": "had → 'd, would → 'd",
+  "example": "If I'd known, I'd have told you."
+ },
+ {
+  "id": "C275",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ปฏิเสธ",
+  "back": "hadn't + V3 / wouldn't have + V3",
+  "example": "If it hadn't rained, we'd have gone."
+ },
+ {
+  "id": "C276",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "past perfect โครงสร้าง",
+  "back": "had + V3",
+  "example": "She had left."
+ },
+ {
+  "id": "C277",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "past perfect ใช้เมื่อไหร่",
+  "back": "เหตุการณ์ที่เกิดก่อนอีกเหตุการณ์ในอดีต",
+  "example": "When I arrived, the film had started."
+ },
+ {
+  "id": "C278",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "past perfect ปฏิเสธ",
+  "back": "hadn't + V3",
+  "example": "He hadn't eaten."
+ },
+ {
+  "id": "C279",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "past perfect + by the time",
+  "back": "by the time + past simple",
+  "example": "By the time we arrived, they had left."
+ },
+ {
+  "id": "C280",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "past perfect + never",
+  "back": "never + had + V3",
+  "example": "I had never seen snow."
+ },
+ {
+  "id": "C281",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: เปรียบเทียบกาล",
+  "back": "past simple = ทีหลัง · past perfect = ก่อน",
+  "example": "When I arrived, she had left."
+ },
+ {
+  "id": "C282",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: ใช้ V3",
+  "back": "had gone ✗ had went",
+  "example": "He had gone."
+ },
+ {
+  "id": "C283",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: second ≠ third",
+  "back": "second = ไม่จริงในปัจจุบัน · third = ไม่จริงในอดีต",
+  "example": "If I had money (ตอนนี้) / If I'd had money (เมื่อก่อน)"
+ },
+ {
+  "id": "C284",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: mixed",
+  "back": "if + had + V3 อย่างเดียว ไม่ใส่ would",
+  "example": "If I had known ..."
+ },
+ {
+  "id": "C285",
+  "lesson": "9B",
+  "unit": 9,
+  "kind": "grammar",
+  "tag": "t",
+  "front": "กับดัก: had + V3 ไม่ใช่ had + V1",
+  "back": "✗ had study",
+  "example": "I had studied."
+ },
+ {
+  "id": "C291",
+  "lesson": "6B",
+  "unit": 6,
+  "kind": "grammar",
+  "tag": "g",
+  "front": "ถามความสามารถอดีต",
+  "back": "Could you ...? / Were you able to ...?",
+  "example": "Could you swim at five?"
+ }
+]

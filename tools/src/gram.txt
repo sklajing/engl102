@@ -1,0 +1,120 @@
+6A|You ___ wear a seat belt in a car. It's the law.|have to|don't have to|needn't to|oughtn't|กฎหมายบังคับ = have to (ข้อบังคับจากภายนอก) · don't have to = ไม่จำเป็น · needn't ไม่ตามด้วย to · oughtn't = ไม่ควร
+6A|Visitors ___ take photos inside the museum. It's forbidden.|mustn't|don't have to|should|might|ถูกห้าม = mustn't · don't have to = ไม่จำเป็น (ทำก็ได้) · should = ควร · might = อาจจะ จึงผิดความหมาย
+6A|It's a holiday tomorrow, so we ___ get up early.|don't have to|mustn't|didn't have to|haven't to|พรุ่งนี้ไม่จำเป็นต้องตื่นเช้า = don't have to · mustn't = ห้าม (ผิดความหมาย) · didn't have to เป็นอดีต · haven't to ไม่ใช่รูปที่ถูก
+6A|I ___ finish my project last night, so I stayed up until 2 a.m.|had to|must|have to|ought to|เหตุการณ์ในอดีตใช้ had to (must ไม่มีรูปอดีต) · have to เป็นปัจจุบัน · ought to ใช้ให้คำแนะนำ
+6A|You look exhausted. You ___ take a few days off.|should|needn't|mustn't|can't|should = ควร (ให้คำแนะนำ) · needn't = ไม่จำเป็น · mustn't = ห้าม · can't = ทำไม่ได้ ไม่เข้ากับบริบท
+6A|___ you have to wear a uniform at university?|Do|Are|Have|Must|have to ทำหน้าที่เหมือนกริยาทั่วไป ถามด้วย Do/Does · Are/Have ใช้ไม่ได้ · Must ไม่ใช้ร่วมกับ have to
+6A|She ___ work on Saturdays because the shop is open.|has to|have to|must to|haves to|ประธานเอกพจน์ she ใช้ has to · have to ใช้กับ I/you/we/they · must to ผิดเพราะ modal ไม่มี to · haves ไม่มี
+6A|Children under 12 ___ pay. Entry is free for them.|don't have to|mustn't|can't|shouldn't|เข้าฟรี = ไม่จำเป็นต้องจ่าย (don't have to) · mustn't = ห้ามจ่าย ซึ่งตรงข้ามกับความหมาย
+6A|You ___ tell anyone my secret. Promise me!|mustn't|don't have to|ought to|might|ห้ามบอกใคร = mustn't · don't have to = ไม่จำเป็น · ought to = ควร · might = อาจจะ ไม่ตรงกับบริบทของคำสัญญา
+6A|We have plenty of food, so you ___ bring anything to the party.|needn't|mustn't|oughtn't|hadn't|ไม่จำเป็น = needn't (= don't have to) · mustn't = ห้าม · oughtn't = ไม่ควร · hadn't ผิดรูป
+6A|We ___ hurry. The train doesn't leave for another hour.|needn't|mustn't|can't|shouldn't to|ยังมีเวลาตั้งหนึ่งชั่วโมง = ไม่จำเป็นต้องรีบ (needn't) · mustn't = ห้ามรีบ ไม่สมเหตุผล
+6A|You ___ drive faster than 30 km/h here. The speed limit is 30.|mustn't|don't have to|can|ought to|มีขีดจำกัดความเร็ว = ห้ามขับเร็วกว่านั้น (mustn't) · don't have to = ไม่จำเป็น · can = ทำได้ · ought to = ควร ทั้งหมดขัดกับป้ายจำกัดความเร็ว
+6A|If you have a headache, you ___ see a doctor.|ought to|ought|must to|oughtn't to|ought to + V1 = ควร (คำแนะนำ) · ought ต้องมี to · must to ผิดรูป
+6A|Which sentence is correct?|I had to pay a fine yesterday.|I must pay a fine yesterday.|I have to paid a fine yesterday.|I had pay a fine yesterday.|เหตุการณ์เมื่อวานใช้ had to + V1 · must ไม่ใช้กับอดีต · have to ตามด้วย V1 ไม่ใช่ช่อง 3
+6A|Which sentence means "It is not necessary"?|You needn't wait.|You mustn't wait.|You can't wait.|You oughtn't wait.|needn't = ไม่จำเป็น · mustn't = ห้าม · can't = ทำไม่ได้ · oughtn't = ไม่ควร
+6B|I ___ ride a bike when I was four.|could|can|am able to|will be able to|ความสามารถในอดีต = could · can เป็นปัจจุบัน · am able to เป็นปัจจุบัน · will be able to เป็นอนาคต
+6B|Next year, I hope I ___ speak English fluently.|will be able to|was able to|could|am able|อนาคตใช้ will be able to (can ไม่มีรูปอนาคต) · am able ขาด to
+6B|I'm sorry I ___ come to your party last night. I was ill.|couldn't|can't|won't be able to|mustn't|พูดถึงเมื่อคืน (อดีต) ใช้ couldn't · can't เป็นปัจจุบัน · mustn't = ห้าม
+6B|When I was a child, I ___ swim, but I learned when I was ten.|couldn't|can't|won't|mustn't|อดีต + ทำไม่ได้ = couldn't
+6B|___ I borrow your pen, please?|Can|Do|Have|Am|ขออนุญาตใช้ Can I...? · Do/Am/Must ไม่ใช้ถามขออนุญาตแบบนี้
+6B|In this country you ___ drive at 17. It's allowed.|can|must|have to|needn't|อนุญาต = can · must/have to = บังคับ · needn't = ไม่จำเป็น
+6B|The firefighter ___ save the child from the fire last night.|was able to|can|is able to|will be able to|ช่วยเด็กสำเร็จครั้งเดียวในอดีต ใช้ was able to · can/is able to เป็นปัจจุบัน
+6B|The lights are on, so he ___ be at home.|must|can't|needn't|mustn't|มีหลักฐาน (ไฟเปิด) จึงเดาว่าอยู่บ้านแน่ ๆ = must · can't = เป็นไปไม่ได้ ตรงข้าม
+6B|That ___ be Tom's car. He doesn't have a car.|can't|must|has to|should|เดาว่าเป็นไปไม่ได้ = can't be · must be = คงเป็นแน่ ตรงข้ามกับเหตุผล
+6B|You ___ use your phone in the library. It's forbidden.|can't|can|are able to|might|ถูกห้าม = can't · can/are able to = ทำได้ ตรงข้าม
+6B|___ you able to swim when you were ten?|Were|Could|Did|Can|be able to ในอดีตใช้ Were you able to...? · Could/Can ไม่ตามด้วย able to · Did ผิดโครงสร้าง
+6B|I have never ___ to whistle.|been able|could|able|can|present perfect ของ be able to = have never been able to · could/can ไม่ใช้หลัง have
+6B|The test was easy. Everyone ___ finish it in thirty minutes.|was able to|can|is able to|will be able to|พูดถึงเหตุการณ์อดีต ใช้ was able to · อีกสามข้อไม่ใช่อดีต
+6B|Which sentence is correct?|He can't be tired. He slept ten hours.|He mustn't be tired. He slept ten hours.|He doesn't can be tired. He slept ten hours.|He can't to be tired. He slept ten hours.|can't be = เป็นไปไม่ได้ (เดา) · mustn't ไม่ใช้เดา · modal ไม่ใช้ do และไม่มี to
+6B|Can you tell me how to get to the station? ~ I'm afraid I ___ help you. I'm a visitor here too.|can't|mustn't|needn't|wouldn't|พูดว่าช่วยไม่ได้ = can't · mustn't = ห้าม · needn't = ไม่จำเป็น · wouldn't ไม่ใช่การบอกความสามารถ
+7A|Please ___ the music. It's too loud.|turn down|turn up|turn on|turn into|turn down = ลดเสียง · turn up = เพิ่มเสียง · turn on = เปิด · turn into = กลายเป็น
+7A|I'll ___ you at the station at six.|pick up|pick out|pick on|pick at|pick someone up = ไปรับ · pick out = เลือก · pick on = รังแก · pick at = จิ้มกินนิดหน่อย
+7A|She ___ her old clothes and gave them to charity.|sorted out|looked after|got on|ran out|sort out = คัดแยก/จัดการ · look after = ดูแล · get on = เข้ากันได้ · run out = หมด
+7A|The car ___ of petrol on the motorway.|ran out|ran into|ran away|ran over|run out of = หมด · run into = ชน/บังเอิญเจอ · run away = หนี · run over = ขับทับ
+7A|I can't find my keys. Can you help me ___ them?|look for|look after|look into|look up to|look for = ตามหา · look after = ดูแล · look into = สืบสวน · look up to = ยกย่อง
+7A|He ___ his job last year and moved to Spain.|gave up|gave in|gave away|gave out|give up = เลิก · give in = ยอมแพ้ · give away = แจก · give out = แจกจ่าย/หมดแรง
+7A|Choose the correct sentence.|She picked it up.|She picked up it.|She picked it on up.|She up picked it.|phrasal verb แยกได้: ถ้ากรรมเป็นสรรพนาม (it, them) ต้องคั่นกลาง picked it up
+7A|Choose the correct sentence.|She looks after him.|She looks him after.|She looks after to him.|She after looks him.|look after แยกไม่ได้ กรรมอยู่หลังเสมอ looks after him
+7A|I need to ___ this form before Friday.|fill in|fill on|fill at|fill for|fill in a form = กรอกแบบฟอร์ม
+7A|The plane ___ at 8:00 and landed at 10:30.|took off|took out|took on|took in|take off = (เครื่องบิน) ขึ้น · take out = เอาออก · take on = รับ · take in = เข้าใจ/หลอก
+7A|Our meeting was ___ because of the storm.|called off|called up|called on|called in|call off = ยกเลิก · call up = โทรหา · call on = แวะเยี่ยม · call in = เรียกมา
+7A|Can you ___ the lights when you leave?|switch off|switch up|switch over|switch in|switch off = ปิด · switch over = เปลี่ยนช่อง
+7A|I get ___ well with my new colleagues.|on|in|off|up|get on well with = เข้ากันได้ดี
+7A|Which sentence uses a phrasal verb with NO object?|The bus broke down.|She turned off the light.|He picked up the phone.|They looked after the baby.|broke down ไม่มีกรรม ส่วนอีกสามประโยคมีกรรม (the light, the phone, the baby)
+7A|He took his shoes ___ at the door.|off|after|into|with|take off = ถอด (รองเท้า เสื้อผ้า)
+7B|I enjoy ___ to music while I study.|listening|to listen|listen|listened|enjoy + V-ing
+7B|She decided ___ a new job.|to look for|looking for|look for|looked for|decide + to V1
+7B|He can't afford ___ a new car.|to buy|buying|buy|bought|afford + to V1
+7B|My parents let me ___ out late at weekends.|stay|to stay|staying|stayed|let + กรรม + V1 (ไม่มี to)
+7B|The teacher made us ___ the exercise again.|do|to do|doing|did|make + กรรม + V1 (ไม่มี to) = บังคับให้ทำ
+7B|I'm thinking about ___ my job.|changing|to change|change|changed|หลังบุพบท (about) ใช้ V-ing
+7B|They asked me ___ the door.|to close|closing|close|closed|ask + กรรม + to V1
+7B|I'm looking forward to ___ you next week.|seeing|see|have seen|saw|look forward to + V-ing (to ตัวนี้เป็นบุพบท)
+7B|She avoided ___ the truth.|telling|to tell|tell|told|avoid + V-ing
+7B|I forgot ___ the door, so the house wasn't safe.|to lock|locking|lock|locked|forget to V1 = ลืมทำ · forget V-ing = ลืมว่าเคยทำ
+7B|I'll never forget ___ the Eiffel Tower for the first time.|seeing|to see|see|seen|forget + V-ing = จำเหตุการณ์ในอดีตได้ (ไม่ลืม)
+7B|We hope ___ you soon.|to see|seeing|see|seen|hope + to V1
+7B|He's good at ___ people laugh.|making|make|to make|made|บุพบท at + V-ing
+7B|Which sentence is correct?|I want you to help me.|I want that you help me.|I want you helping me.|I want you help me.|want + กรรม + to V1
+7B|My boss warned me ___ late again.|not to be|don't be|not being|to not been|warn + กรรม + (not) to V1
+8A|I ___ my hair cut every six weeks.|have|am|make|do|have + กรรม + V3 = จ้างคนอื่นทำให้
+8A|She ___ her car repaired last week.|had|has|have|was|อดีตใช้ had + กรรม + V3
+8A|We're going to ___ the house painted next month.|have|make|do|be|have + the house + painted (V3)
+8A|He ___ his passport photo taken yesterday.|had|has|was|made|เหตุการณ์เมื่อวาน ใช้ had + กรรม + V3
+8A|I need to ___ my eyes tested.|have|do|give|take|have my eyes tested = ไปตรวจสายตา
+8A|How often do you ___ your teeth checked?|have|are|make|do|do-support + have + กรรม + V3
+8A|Which sentence means someone else cleaned the windows?|I had the windows cleaned.|I cleaned the windows.|I had cleaned the windows.|I was cleaned the windows.|have + กรรม + V3 = ให้คนอื่นทำ · I cleaned = ทำเอง · had cleaned = past perfect
+8A|We ___ a new kitchen fitted last year.|had|have|were|made|เหตุการณ์ปีที่แล้ว ใช้ had
+8A|She's having her nails ___ at the moment.|done|do|doing|did|have + กรรม + V3
+8A|I ___ my laptop fixed yet.|haven't had|haven't have|don't had|hadn't have|yet ใช้ present perfect: haven't had ... fixed yet
+8A|Where did you ___ your hair dyed?|have|make|do|take|did you have your hair dyed? = ไปย้อมผมที่ไหน
+8A|He had his bike ___ last night.|stolen|steal|stealing|to steal|have + กรรม + V3 ใช้กับเรื่องไม่ดีที่เกิดกับเราได้ด้วย
+8A|They're having a swimming pool ___ in the garden.|built|build|building|to build|have + กรรม + V3
+8A|Which sentence means a hairdresser cut my hair?|I had my hair cut.|I had cut my hair.|I cut my hair.|My hair has had cut.|had + กรรม + V3 = ให้ช่างตัดให้
+8A|She ___ her house cleaned every week.|has|have|is|does|ประธาน she → has + กรรม + V3
+8B|The Eiffel Tower ___ in 1889.|was built|built|is built|has built|อดีต passive = was/were + V3
+8B|English ___ all over the world.|is spoken|speaks|is speaking|was spoken|ปัจจุบัน passive = is/are + V3
+8B|These cars ___ in Germany.|are made|is made|make|are making|กรรมพหูพจน์ → are made
+8B|The window ___ by a football yesterday.|was broken|broke|is broken|has broken|อดีต passive: was broken (by + ผู้กระทำ)
+8B|A new bridge ___ next year.|will be built|will build|is building|built|อนาคต passive = will be + V3
+8B|The thieves ___ by the police last night.|were arrested|arrested|have arrested|are arrested|อดีต + พหูพจน์ → were arrested
+8B|My phone ___ yet.|hasn't been fixed|hasn't fix|isn't being fix|wasn't been fixed|present perfect passive = has/have been + V3
+8B|The meeting ___ because of the rain.|was cancelled|cancelled|is cancelling|has cancel|passive อดีต: was cancelled
+8B|Many castles ___ in the 12th century.|were built|was built|are built|built|พหูพจน์ + อดีต = were built
+8B|The telephone ___ by Alexander Graham Bell.|was invented|invented|is invented|has invented|passive อดีต + by + ผู้กระทำ
+8B|The documents ___ at the moment.|are being checked|are checking|are checked|were being checked|ปัจจุบันกำลังเกิดขึ้น passive = am/is/are being + V3
+8B|Rice ___ by farmers in many Asian countries.|is grown|grows|is growing|has grown|passive ปัจจุบัน is grown by + ผู้กระทำ
+8B|The film ___ by a famous director.|was directed|directed|was direct|has directed|was + V3
+8B|Choose the correct passive of "They are repairing the road."|The road is being repaired.|The road is repaired.|The road was being repair.|The road has repaired.|ปัจจุบันกำลังเกิด → is being + V3
+8B|The letter ___ yesterday, but it hasn't arrived.|was sent|sent|is sent|has sent|เมื่อวาน → was sent
+9A|"I'm tired," she said. → She said she ___ tired.|was|is|were|has been|ถอยกาล am/is → was
+9A|"I like pizza," he said. → He said he ___ pizza.|liked|likes|like|had like|present simple → past simple
+9A|"I'll call you," he said. → He said he ___ call me.|would|will|can|shall|will → would
+9A|"We've finished," they said. → They said they ___ finished.|had|have|were|has|present perfect → past perfect
+9A|"I can swim," she said. → She said she ___ swim.|could|can|able to|would can|can → could
+9A|"Where do you live?" he asked me. → He asked me where I ___.|lived|do live|live|did live|ประโยคคำถามที่รายงาน เรียงเป็นประโยคบอกเล่า ไม่มี do/did และถอยกาล
+9A|"Are you hungry?" she asked. → She asked me ___ I was hungry.|if|that|what|do|yes/no question ใช้ if/whether
+9A|"Don't be late," the teacher said. → The teacher told us ___ late.|not to be|don't be|to not being|not be|คำสั่งปฏิเสธ → told + กรรม + not to V1
+9A|"Please sit down," he said. → He asked me ___ down.|to sit|sit|sitting|sat|คำขอ → asked + กรรม + to V1
+9A|Last week she said, "I'm leaving tomorrow." → She said she was leaving ___.|the next day|tomorrow|the day before|now|tomorrow → the next day / the following day
+9A|"I saw him yesterday," she said. → She said she ___ him the day before.|had seen|has seen|sees|will see|past simple → past perfect
+9A|"What time does the film start?" he asked. → He asked what time the film ___.|started|did start|was start|does start|ถอยกาล present → past และไม่ใช้ did
+9A|"I have a car," she said. → She told me that she ___ a car.|had|would have|have|is having|present simple → past simple
+9A|"Open your books," the teacher said. → The teacher told the students ___ their books.|to open|opening|open|they open|คำสั่ง → told + กรรม + to V1
+9A|"I'll finish the report tomorrow," he said. → He said he ___ the report the next day.|would finish|will finish|finishes|had finish|will → would
+9B|If I ___ harder, I would have passed the exam.|had studied|studied|would study|have studied|third conditional: if + had + V3, would have + V3
+9B|If she had left earlier, she ___ the train.|would have caught|would catch|had caught|will catch|ผลลัพธ์ third conditional = would have + V3
+9B|We ___ lost if we had taken a map.|wouldn't have got|won't get|hadn't got|didn't get|ผลลัพธ์ที่ไม่เกิดขึ้นในอดีต = wouldn't have + V3
+9B|If it hadn't rained, we ___ to the beach.|would have gone|would go|had gone|went|if + had + V3 → would have + V3
+9B|I would have helped you if you ___ me.|had asked|asked|would ask|have asked|ใน if-clause ใช้ had + V3 ห้ามใช้ would
+9B|When we arrived, the film ___ already started.|had|has|was|did|past perfect: had + V3 (เกิดก่อนอีกเหตุการณ์ในอดีต)
+9B|She ___ never seen snow before she went to Canada.|had|has|have|was|never + had + V3
+9B|After he ___ dinner, he washed up.|had eaten|has eaten|was eating|would eat|เหตุการณ์ที่เกิดก่อน ใช้ past perfect
+9B|If they ___ the advice, they wouldn't have lost money.|had followed|followed|would follow|have followed|if + had + V3
+9B|Which sentence is a third conditional?|If I had known, I would have told you.|If I knew, I would tell you.|If I know, I will tell you.|If I knew, I would have told you.|third = if + had + V3, would have + V3
+9B|By the time we got to the cinema, the film ___.|had started|started|has started|was starting|by the time + past simple → past perfect
+9B|I was tired because I ___ well the night before.|hadn't slept|haven't slept|wasn't sleeping|don't sleep|เหตุผลที่เกิดก่อนอดีต → past perfect
+9B|If he hadn't missed the bus, he ___ late.|wouldn't have been|wouldn't be|hadn't been|won't be|ผลลัพธ์ third conditional
+9B|She ___ the exam if she had worked harder.|would have passed|would pass|had passed|passed|would have + V3
+9B|Which sentence is correct?|We had finished dinner when she called.|We have finished dinner when she called.|We had finish dinner when she called.|We finished had dinner when she called.|had + V3 (ช่อง 3) ไม่ใช่ V1

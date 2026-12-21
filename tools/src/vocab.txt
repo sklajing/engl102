@@ -1,0 +1,120 @@
+6A|We asked the waiter for the ___ because we wanted to pay.|bill|menu|starter|napkin|bill = ใบเสร็จ/บิล · menu = เมนู · starter = อาหารเรียกน้ำย่อย · napkin = ผ้าเช็ดปาก
+6A|I need a ___ to wipe my mouth.|napkin|saucer|tablecloth|ashtray|napkin = ผ้า/กระดาษเช็ดปาก · saucer = จานรองถ้วย · tablecloth = ผ้าปูโต๊ะ · ashtray = ที่เขี่ยบุหรี่
+6A|The soup was too salty, so I asked for a glass of ___.|water|pepper|mustard|sugar|water = น้ำ (ลดความเค็ม) · pepper = พริกไทย · mustard = มัสตาร์ด · sugar = น้ำตาล
+6A|There is salt and ___ on every table.|pepper|cheese|honey|toast|salt and pepper = เกลือและพริกไทย เครื่องปรุงคู่กัน
+6A|For ___, I had soup. Then I had a steak as my main course.|starter|dessert|tip|service|starter = อาหารเรียกน้ำย่อย (ก่อนจานหลัก) · dessert = ของหวาน (หลังจานหลัก)
+6A|We hadn't made a ___, so we had to wait 40 minutes for a table.|reservation|receipt|recipe|review|reservation = การจอง · receipt = ใบเสร็จ · recipe = สูตรอาหาร · review = บทวิจารณ์
+6A|The ___ was excellent: the waiter was friendly and quick.|service|portion|menu|course|service = การบริการ · portion = ปริมาณอาหารต่อจาน · course = อาหารแต่ละคอร์ส
+6A|I couldn't finish my meal. The ___ was huge.|portion|receipt|review|reservation|portion = ปริมาณอาหารต่อจาน
+6A|We left a 10% ___ because the service was good.|tip|fee|price|change|tip = ทิป · fee = ค่าธรรมเนียม · price = ราคา · change = เงินทอน
+6A|The waiter took our ___ and wrote it down.|order|invitation|complaint|recipe|take an order = รับออร์เดอร์
+6A|I'd like to make a ___ about the food. It was cold.|complaint|reservation|compliment|reply|complaint = คำร้องเรียน · compliment = คำชม · reservation = การจอง
+6A|This restaurant is very popular. It's always ___.|packed|empty|quiet|cheap|packed = แน่นขนัด · empty = ว่าง · quiet = เงียบ
+6A|The steak was cooked perfectly: ___ and juicy.|tender|raw|bland|burnt|tender = (เนื้อ) นุ่ม · raw = ดิบ · bland = จืด · burnt = ไหม้
+6A|I don't like spicy food. I prefer something ___.|mild|tender|fresh|salty|mild = รสอ่อน ไม่เผ็ด
+6A|The soup had no taste at all. It was ___.|bland|spicy|sour|fresh|bland = จืดชืด · spicy = เผ็ด · sour = เปรี้ยว
+6B|To make a hole in the wall, you need a ___.|drill|brush|ladder|torch|drill = สว่าน · brush = แปรง · ladder = บันได · torch = ไฟฉาย
+6B|I'm going to ___ a shelf in the living room.|put up|put off|put out|put away|put up = ติดตั้ง · put off = เลื่อน · put out = ดับ · put away = เก็บเข้าที่
+6B|We need a ___ to reach the top of the bookcase.|ladder|plug|hammer|bucket|ladder = บันได · plug = ปลั๊ก · hammer = ค้อน · bucket = ถัง
+6B|Use a ___ to turn the screw.|screwdriver|hammer|saw|pliers|screwdriver = ไขควง · hammer = ค้อน · saw = เลื่อย · pliers = คีม
+6B|The tap is dripping. We need to call a ___.|plumber|electrician|decorator|chef|plumber = ช่างประปา · electrician = ช่างไฟ · decorator = ช่างตกแต่ง
+6B|The lights don't work. Maybe the ___ has blown.|fuse|tap|pipe|drain|fuse = ฟิวส์ · tap = ก๊อกน้ำ · pipe = ท่อ · drain = ท่อระบายน้ำ
+6B|He used a ___ to cut the plank in half.|saw|spanner|drill|brush|saw = เลื่อย · spanner = ประแจ · drill = สว่าน
+6B|It's dark under the sink. Pass me the ___, please.|torch|paintbrush|glue|mop|torch = ไฟฉาย · paintbrush = พู่กันทาสี · glue = กาว · mop = ไม้ถูพื้น
+6B|We decided to ___ the kitchen walls yellow.|paint|glue|drill|mend|paint = ทาสี · glue = ติดกาว · drill = เจาะ · mend = ซ่อม
+6B|I need a ___ to put this nail in the wall.|hammer|spanner|screwdriver|tape|hammer = ค้อน (ตอกตะปู) · spanner = ประแจ · tape = เทป
+6B|The chair is broken. Can you ___ it?|fix|cook|spill|cut|fix = ซ่อม · cook = ทำอาหาร · spill = ทำหก · cut = ตัด
+6B|The washing machine ___ down, so we had to buy a new one.|broke|took|put|turned|break down = (เครื่อง) เสีย
+6B|Use some ___ to stick the paper to the wall.|glue|nails|hammer|pliers|glue = กาว · nail = ตะปู · hammer = ค้อน · pliers = คีม
+6B|A ___ is a tool you use to tighten or loosen nuts and bolts.|spanner|saw|brush|ladder|spanner = ประแจ (ขัน/คลายน็อต)
+6B|I'm not very ___. I can't even change a light bulb!|handy|tender|packed|bland|handy = ถนัดงานช่าง · tender/packed/bland เป็นคำเกี่ยวกับอาหารหรือสถานที่
+7A|I need to ___ some cash from the ATM.|withdraw|deposit|borrow|owe|withdraw = ถอนเงิน · deposit = ฝากเงิน · borrow = ยืม · owe = เป็นหนี้
+7A|Please ___ your card and enter your PIN.|insert|cancel|refuse|lend|insert = เสียบ/ใส่ · cancel = ยกเลิก · refuse = ปฏิเสธ · lend = ให้ยืม
+7A|The ATM gave me a ___ showing my balance.|receipt|recipe|review|ticket|receipt = ใบเสร็จ · recipe = สูตรอาหาร · review = บทวิจารณ์
+7A|I forgot my ___, so I couldn't take money out.|PIN|tip|bill|balance|PIN = รหัสบัตร · tip = ทิป · bill = บิล · balance = ยอดคงเหลือ
+7A|You can ___ cheques at this machine.|deposit|withdraw|owe|save|deposit = ฝาก · withdraw = ถอน · owe = เป็นหนี้
+7A|How much is in my account? I'll check my ___.|balance|change|wage|cash|balance = ยอดเงินคงเหลือ · change = เงินทอน · wage = ค่าจ้าง
+7A|My bank lets me go into ___ so I can spend more than I have.|overdraft|deposit|pension|interest|overdraft = การเบิกเงินเกินบัญชี · pension = เงินบำนาญ · interest = ดอกเบี้ย
+7A|I'm saving ___ for a new laptop.|up|out|off|over|save up for = เก็บเงินเพื่อซื้อ...
+7A|I ___ €20 from my brother yesterday.|borrowed|lent|owed|saved|borrow = ยืมมา · lend = ให้ยืม · owe = ติดหนี้ · save = เก็บออม
+7A|Could you ___ me €10 until Friday?|lend|borrow|owe|earn|lend someone money = ให้ใครยืมเงิน · borrow = ยืมจากคนอื่น
+7A|The ATM ran ___ of cash on Saturday night.|out|off|up|down|run out of = หมด
+7A|I'm trying to cut ___ on spending this month.|down|over|in|away|cut down on = ลด...
+7A|She paid ___ her loan in two years.|off|out|in|on|pay off = ผ่อนจนหมด
+7A|He's very generous. He ___ a lot of money to charity every year.|donates|owes|borrows|saves|donate = บริจาค
+7A|I have to ___ my credit card bill by Friday.|pay|take|put|keep|pay a bill = จ่ายบิล
+7B|We saw a really funny ___ at the theatre. The actors made us laugh all night.|comedy|concert|gallery|album|comedy = ละครตลก · concert = คอนเสิร์ต · gallery = หอศิลป์ · album = อัลบั้ม
+7B|The ___ clapped loudly at the end of the show.|audience|cast|crew|band|audience = ผู้ชม · cast = นักแสดงทั้งหมด · crew = ทีมงาน · band = วงดนตรี
+7B|The ___ in the play were brilliant, especially the young lead.|actors|audience|stage|seats|actors = นักแสดง · audience = ผู้ชม · stage = เวที
+7B|We had seats in the front ___, very close to the stage.|row|table|queue|floor|row = แถวที่นั่ง · queue = แถวคอย
+7B|There's an ___ of 20 minutes halfway through the musical.|interval|audience|encore|review|interval = ช่วงพักครึ่ง · encore = การแสดงเพิ่มตามเสียงเรียกร้อง · review = บทวิจารณ์
+7B|The band came back on stage to play an ___ after the show.|encore|interval|rehearsal|scene|encore = เพลง/การแสดงเพิ่ม · rehearsal = การซ้อม · scene = ฉาก
+7B|I'd like to book two ___ for Saturday night's concert.|tickets|prizes|tables|menus|ticket = ตั๋ว
+7B|The concert was ___ out within an hour.|sold|bought|paid|taken|sold out = ตั๋วหมด
+7B|The actors practise at a ___ before the first night.|rehearsal|review|festival|scene|rehearsal = การซ้อม · review = บทวิจารณ์ · festival = เทศกาล
+7B|The theatre critic wrote a bad ___ of the play.|review|rehearsal|scene|script|review = บทวิจารณ์ · script = บทละคร · scene = ฉาก
+7B|The singer was ___ by thousands of fans.|cheered|repaired|withdrawn|rehearsed|cheer = ส่งเสียงเชียร์
+7B|In ballet, the ___ wear special shoes.|dancers|audience|composers|conductors|dancer = นักเต้น · composer = นักแต่งเพลง · conductor = วาทยกร
+7B|The ___ led the orchestra beautifully.|conductor|composer|ticket|plot|conductor = วาทยกร (ผู้ควบคุมวง) · composer = ผู้แต่งเพลง
+7B|The ___ of the play was set in a hospital.|plot|stage|row|cast|plot = เนื้อเรื่อง · stage = เวที · cast = นักแสดง
+7B|Both of them ___ for the leading role in the musical.|auditioned|rehearsed|applauded|booked|audition = ทดสอบการแสดงเพื่อรับบท
+8A|I try to eat a balanced ___: lots of fruit and vegetables.|diet|exercise|treatment|habit|diet = อาหารที่กินเป็นประจำ · exercise = การออกกำลังกาย · treatment = การรักษา
+8A|She goes to the gym three times a week to stay ___.|fit|lazy|tender|flat|stay fit = รักษาร่างกายให้แข็งแรง
+8A|After a long day, I enjoy a hot ___ to relax my muscles.|massage|haircut|manicure|diet|massage = นวด · manicure = ทำเล็บ · haircut = ตัดผม
+8A|She wants to ___ her hair red.|dye|comb|trim|shave|dye = ย้อมสี · comb = หวี · trim = ตัดแต่ง · shave = โกน
+8A|I've put on weight, so I'm on a ___.|diet|course|queue|list|be on a diet = ลดน้ำหนัก/คุมอาหาร
+8A|Doing yoga is a good way to reduce ___.|stress|energy|health|muscle|reduce stress = ลดความเครียด
+8A|You should always wear sun ___ in summer.|cream|shampoo|polish|salt|sun cream = ครีมกันแดด
+8A|She had a facial and a ___ at the spa.|manicure|concert|diet|stretch|manicure = ทำเล็บมือ · facial = ทำหน้า
+8A|I'm trying to cut ___ on sugar.|down|take|put|turn|cut down on = ลด
+8A|I went to the dentist for a ___.|check-up|make-up|work-out|wake-up|check-up = การตรวจสุขภาพ · make-up = เครื่องสำอาง · work-out = ออกกำลังกาย
+8A|Before exercise, you should ___ to avoid injury.|warm up|wake up|pick up|give up|warm up = วอร์มอัพ
+8A|I've started to ___ a healthier lifestyle.|follow|borrow|reach|catch|follow a lifestyle = ใช้ชีวิตแบบ...
+8A|It's important to get enough ___. I need eight hours every night.|sleep|sunshine|food|treatment|enough sleep = นอนให้พอ
+8A|She felt tired all the time, so she made an ___ with the doctor.|appointment|agreement|engagement|arrangement|make an appointment = นัดหมาย (หมอ)
+8A|Eating too much sugar is ___ for your teeth.|harmful|helpful|harmless|healthy|harmful = เป็นอันตราย · harmless = ไม่เป็นอันตราย
+8B|The ___ of Hastings took place in 1066.|Battle|Treaty|Army|Soldier|Battle of Hastings = ยุทธการที่เฮสติงส์
+8B|The two countries have been at ___ for three years.|war|rest|trade|order|at war = อยู่ในภาวะสงคราม
+8B|The soldiers ___ the castle after a long siege.|captured|rescued|decorated|founded|capture = ยึดครอง · rescue = ช่วยเหลือ · found = ก่อตั้ง
+8B|The general led his ___ into battle.|army|audience|crowd|queue|army = กองทัพ
+8B|Thousands of people were ___ in the battle.|killed|born|invented|decorated|kill = ฆ่า (ในที่นี้ถูกฆ่า)
+8B|The two countries signed a peace ___ to end the war.|treaty|order|siege|battle|treaty = สนธิสัญญา
+8B|The cathedral took a hundred years to ___.|build|demolish|defeat|invade|build = สร้าง · demolish = รื้อถอน · defeat = เอาชนะ · invade = บุกรุก
+8B|The castle was ___ by an enemy army in 1415.|attacked|decorated|restored|opened|attack = โจมตี · restore = บูรณะ
+8B|Many old buildings were ___ in the war, but this church survived.|destroyed|founded|designed|opened|destroy = ทำลาย
+8B|The palace has been ___ and now looks as it did 300 years ago.|restored|demolished|invaded|surrendered|restore = บูรณะ · demolish = รื้อทิ้ง
+8B|The Tower of London is a famous ___ in England.|landmark|battle|siege|enemy|landmark = สถานที่สำคัญ/สถานที่ที่เป็นสัญลักษณ์
+8B|The country was ___ by a larger neighbour in 1939.|invaded|repaired|designed|discovered|invade = บุกรุก/รุกราน
+8B|After a long fight, the army finally ___ and gave up.|surrendered|invaded|defended|attacked|surrender = ยอมแพ้
+8B|The ___ of the old building are very thick, so it stays cool inside.|walls|tickets|rows|wings|wall = กำแพง
+8B|We climbed 300 steps to the top of the ___ and saw the whole city.|tower|siege|treaty|army|tower = หอคอย
+9A|Her ___ to learn languages is amazing.|ability|able|ably|enable|able (adj) → ability (noun) = ความสามารถ
+9A|The ___ was very long and boring.|discussion|discussing|discussed|discussive|discuss → discussion (noun) = การอภิปราย
+9A|He's very ___ with money, so he saves a lot.|careful|caring|careless|carefully|careful = ระมัดระวัง · careless = ประมาท · carefully เป็น adverb
+9A|It's ___ to park here. It's against the law.|illegal|unlegal|dislegal|inlegal|legal → illegal (prefix il- ก่อนตัว l)
+9A|I think it's ___ to cycle without a helmet.|unsafe|disafe|insafe|nonsafe|safe → unsafe (prefix un-)
+9A|He's a ___ musician. He plays in an orchestra.|professional|professor|profession|professionally|professional = มืออาชีพ (adj) · profession = อาชีพ (noun)
+9A|There was a ___ between the two friends about money.|disagreement|disagree|disagreeing|disagreeable|disagree (verb) → disagreement (noun)
+9A|She spoke ___ about her problems.|honestly|honest|honesty|honestness|adverb = adj + ly → honestly
+9A|My neighbour is very ___. She often helps us.|helpful|helpless|helping|helpfully|helpful = ชอบช่วยเหลือ · helpless = ช่วยตัวเองไม่ได้
+9A|The ___ between the two cities is about 200 km.|distance|distant|distantly|distancing|distant (adj) → distance (noun)
+9A|The new law caused ___ among young people.|anger|angrily|angered|angrier|angry (adj) → anger (noun)
+9A|I'm very ___ in modern art.|interested|interesting|interest|interests|interested = สนใจ (ความรู้สึกของเรา) · interesting = น่าสนใจ
+9A|It was a very ___ film, and I fell asleep.|uninteresting|disinteresting|noninteresting|interesting|un- + interesting = ไม่น่าสนใจ
+9A|The ___ of the new bridge took three years.|construction|constructed|constructive|constructing|construct (verb) → construction (noun)
+9A|She is a very ___ businesswoman.|successful|success|succeed|successfully|success (noun) + ful → successful (adj)
+9B|At a wedding, the man who is getting married is the ___.|groom|bride|best man|guest|groom = เจ้าบ่าว · bride = เจ้าสาว · best man = เพื่อนเจ้าบ่าว
+9B|The ___ wore a long white dress.|bride|groom|witness|best man|bride = เจ้าสาว
+9B|My brother asked me to be his ___ and give a speech.|best man|bridesmaid|priest|guest|best man = เพื่อนเจ้าบ่าว (กล่าวสุนทรพจน์)
+9B|They're going on ___ to the Maldives after the wedding.|honeymoon|engagement|anniversary|reception|honeymoon = ฮันนีมูน
+9B|The ___ was held in a big hotel with dinner and dancing.|reception|proposal|honeymoon|engagement|reception = งานเลี้ยงฉลองแต่งงาน
+9B|They exchanged ___ during the ceremony.|rings|gifts|letters|cards|exchange rings = แลกแหวน
+9B|He went down on one knee and ___ to her.|proposed|invited|engaged|married|propose = ขอแต่งงาน
+9B|They've been ___ for six months. The wedding is next June.|engaged|married|divorced|invited|be engaged = หมั้นแล้ว
+9B|After the ___, they signed the register.|ceremony|rehearsal|honeymoon|anniversary|ceremony = พิธี
+9B|Today is our twentieth wedding ___.|anniversary|reception|engagement|invitation|anniversary = วันครบรอบ
+9B|We sent out the ___ to a hundred guests.|invitations|engagements|speeches|souvenirs|invitation = บัตรเชิญ
+9B|They threw ___ over the couple as they left the church.|confetti|rings|cards|tickets|confetti = กระดาษสีโปรย
+9B|The bridesmaids helped her put on her ___.|veil|confetti|speech|cake|veil = ผ้าคลุมหน้าเจ้าสาว
+9B|The wedding ___ had three tiers and was covered in white icing.|cake|dress|ring|gift|wedding cake = เค้กแต่งงาน
+9B|After ten years of marriage, they decided to get ___.|divorced|engaged|dressed|lost|get divorced = หย่า

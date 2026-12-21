@@ -1,0 +1,28 @@
+@page{size:A4;margin:12mm 12mm 16mm 12mm}
+@media print{
+ html,body{background:#fff!important;color:#000!important;font-size:11pt}
+ .noprint,.top,.foot,#view{display:none!important}
+ body.pv #printroot{display:block!important}
+ .pdoc{box-shadow:none!important;margin:0!important;padding:0!important;max-width:none!important}
+ .ph{font-size:17pt;margin:0 0 4mm;border-bottom:1.5pt solid #000;padding-bottom:2mm}
+ .ph2{font-size:13pt;margin:5mm 0 2mm;border-bottom:.7pt solid #000;break-after:avoid;page-break-after:avoid}
+ .nm{margin:4mm 0 5mm;font-size:11pt}
+ .pq{break-inside:avoid;page-break-inside:avoid;margin:0 0 3.2mm}
+ .po{display:grid;grid-template-columns:1fr 1fr;gap:.5mm 6mm;margin-left:5mm;font-size:10.5pt}
+ .pass{border:.7pt solid #000;padding:2.5mm 3mm;margin:2mm 0 3mm;font-size:10.5pt}.pass p{margin:1.2mm 0}
+ .pa{break-inside:avoid;page-break-inside:avoid;margin:0 0 2mm;font-size:10pt}
+ .brk{break-before:page;page-break-before:always}
+ .cover{text-align:center;padding-top:30mm;break-after:page;page-break-after:always}.cover h1{font-size:26pt;margin:8mm 0}.cover .c1{font-size:14pt}.cover .inst{text-align:left;margin:12mm 15mm;font-size:12pt}.cover .nm{text-align:left;margin:12mm 15mm 4mm}
+ .asheet{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6mm;margin-top:4mm}
+ .br{display:flex;align-items:center;gap:2.2mm;height:10mm;font-size:11pt}.br b{width:8mm;text-align:right}
+ .bub{display:inline-flex;width:7mm;height:7mm;border:.9pt solid #000;border-radius:50%;align-items:center;justify-content:center;font-size:8.5pt}
+ .cols2{column-count:2;column-gap:8mm}
+ table.wt{width:100%;border-collapse:collapse;margin-bottom:2mm;font-size:10pt}
+ table.wt td{border-bottom:.4pt solid #888;padding:1mm 1.5mm;vertical-align:top;break-inside:avoid}
+ table.wt td.w{width:42%;font-weight:700}.wt .ex{font-size:8.5pt;color:#333;font-style:italic}
+ .cutpage{display:grid;grid-template-columns:repeat(2,93mm);grid-auto-rows:66mm;break-after:page;page-break-after:always;width:186mm}
+ .cc{border:.4pt dashed #444;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4mm;text-align:center;position:relative;overflow:hidden}
+ .cc small{position:absolute;top:2mm;left:3mm;font-size:8pt;color:#555}
+ .cw{font-size:19pt;font-weight:700;line-height:1.25}.cm{font-size:16pt;line-height:1.3}.ce{font-size:10pt;font-style:italic;margin-top:3mm}
+ h2.ph2,h1.ph{-webkit-print-color-adjust:exact}
+}
