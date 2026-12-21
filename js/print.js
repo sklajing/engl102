@@ -15,22 +15,25 @@ function show(title,html){
   window.scrollTo(0,0);
   App.cleanup=()=>{document.body.classList.remove('pv');document.title='ENGL 102 · ติวสอบ Unit 6–9';};
 }
+App.printDoc=show;
 const scopeCards=(scope,kinds)=>App.D.cards.filter(c=>kinds.includes(c.kind)&&(c.kind==='irregular'||App.inScope(c,scope)));
 const nameLine='<div class="nm">ชื่อ-สกุล ____________________________ รหัสนักศึกษา ______________ วันที่ ____________</div>';
-App.route('print',(path,p)=>{
+App.route('print',async(path,p)=>{
   const k=path[1];
-  if(k==='cards')return sheet(p);if(k==='cut')return cut(p);if(k==='ex')return exs(p);if(k==='exam')return exam(p);
+  if(!k&&App.writingLoad)App.writingCache=await App.writingLoad().catch(()=>[]);
+  if(k==='cards')return sheet(p);if(k==='cut')return cut(p);if(k==='ex')return exs(p);if(k==='exam')return exam(p);if(k==='writing')return App.writingPrint(p);
   const scope=p.scope||'all',kinds=(p.kinds||'vocab,grammar,phrasal,irregular').split(',');
   const exOpts=App.D.E.map(e=>`<option value="${e.id}">${e.title}</option>`).join('')+'<option value="random-midterm">Midterm · สุ่มใหม่</option><option value="random-final">Final · สุ่มใหม่</option>';
   App.view(`<h1>ศูนย์พิมพ์ (A4)</h1><p class="muted">ทุกหน้าพิมพ์ใช้ขนาด A4 ขอบ 12 มม. ขาวดำอ่านได้ และบันทึกเป็น PDF ได้จากหน้าต่างพิมพ์ของเบราว์เซอร์</p>
   <div class="card"><h3>1) ใบสรุปคำศัพท์ / กฎไวยากรณ์ (สองคอลัมน์)</h3><div class="row"><label>ชุด ${App.scopeSelect('s1',scope)}</label>${Object.entries(KINDS).map(([k,v])=>`<label><input type="checkbox" class="k1" value="${k}" ${kinds.includes(k)?'checked':''}> ${v}</label>`).join('')}</div><a class="btn" id="a1">เปิดหน้าพิมพ์</a></div>
   <div class="card"><h3>2) การ์ดสำหรับตัด (8 ใบ/หน้า A4)</h3><p class="muted">พิมพ์สองหน้า (duplex) เลือก "พลิกด้านยาว" (flip on long edge) หน้าหลังสลับซ้ายขวาให้ตรงกับหน้าหน้า</p><div class="row"><label>ชุด ${App.scopeSelect('s2',scope)}</label>${Object.entries(KINDS).map(([k,v])=>`<label><input type="checkbox" class="k2" value="${k}" ${kinds.includes(k)?'checked':''}> ${v}</label>`).join('')}</div><a class="btn" id="a2">เปิดหน้าพิมพ์</a></div>
   <div class="card"><h3>3) แบบฝึกหัด (ใบโจทย์ + ใบเฉลยแยกหน้า)</h3><div class="row"><label>ชุด ${App.scopeSelect('s3',scope)}</label>${['grammar','vocab','reading'].map(t=>`<label><input type="checkbox" class="k3" value="${t}" checked> ${t}</label>`).join('')}<label>เฉลย <select id="an3"><option value="0">ไม่มีเฉลย (ใบโจทย์อย่างเดียว)</option><option value="1">มีเฉลยแยกหน้าท้าย</option><option value="only">เฉพาะเฉลย</option></select></label></div><a class="btn" id="a3">เปิดหน้าพิมพ์</a></div>
-  <div class="card"><h3>4) ข้อสอบจำลอง (ปก + 60 ข้อ + กระดาษคำตอบ A–D)</h3><div class="row"><label>ชุด <select id="s4">${exOpts}</select></label><label>เฉลย <select id="an4"><option value="0">ไม่มีเฉลย</option><option value="1">มีเฉลยแยกหน้าท้ายเล่ม</option></select></label></div><a class="btn" id="a4">เปิดหน้าพิมพ์</a></div>`);
+  <div class="card"><h3>4) ข้อสอบจำลอง (ปก + 60 ข้อ + กระดาษคำตอบ A–D)</h3><div class="row"><label>ชุด <select id="s4">${exOpts}</select></label><label>เฉลย <select id="an4"><option value="0">ไม่มีเฉลย</option><option value="1">มีเฉลยแยกหน้าท้ายเล่ม</option></select></label></div><a class="btn" id="a4">เปิดหน้าพิมพ์</a></div>
+  <div class="card"><h3>5) ใบฝึก Writing (notes + บรรทัดเขียน + ช่องคะแนน)</h3><div class="row"><label>โจทย์ <select id="s5"><option value="all">ทุกโจทย์</option>${(App.writingCache||[]).map(b=>`<option value="${b.id}">${App.esc(b.name)}</option>`).join('')}</select></label><label>ตัวอย่างคำตอบ <select id="an5"><option value="0">ไม่ใส่</option><option value="1">ใส่ท้ายหน้า</option></select></label></div><a class="btn" id="a5">เปิดหน้าพิมพ์</a></div>`);
   const chk=c=>[...document.querySelectorAll(c+':checked')].map(x=>x.value).join(',');
   const upd=()=>{
     a1.href='#/print/cards?'+App.qs({scope:s1.value,kinds:chk('.k1')});a2.href='#/print/cut?'+App.qs({scope:s2.value,kinds:chk('.k2')});
-    a3.href='#/print/ex?'+App.qs({scope:s3.value,types:chk('.k3'),ans:an3.value});a4.href='#/print/exam?'+App.qs({id:s4.value,ans:an4.value});
+    a3.href='#/print/ex?'+App.qs({scope:s3.value,types:chk('.k3'),ans:an3.value});a4.href='#/print/exam?'+App.qs({id:s4.value,ans:an4.value});a5.href='#/print/writing?'+App.qs({id:s5.value,model:an5.value});
   };
   document.querySelectorAll('#view select,#view input').forEach(e=>e.onchange=upd);upd();
 });

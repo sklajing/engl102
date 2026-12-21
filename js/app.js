@@ -73,6 +73,7 @@ App.route('home',()=>{
    <a class="tile" href="#/cards"><b>Flashcards</b><span>${App.D.cards.length} ใบ · ทบทวนแบบ Leitner · อ่านออกเสียงได้ (ทำแล้ว ${nc} ใบ)</span></a>
    <a class="tile" href="#/ex"><b>แบบฝึกหัด</b><span>Grammar · Vocabulary · Reading ${App.D.Q.length} ข้อ พร้อมเฉลยไทย (ข้อที่เคยผิด ${wr})</span></a>
    <a class="tile" href="#/exam"><b>ข้อสอบจำลอง</b><span>Midterm / Final ชุด A, B และสุ่ม · 60 ข้อ จับเวลา</span></a>
+   <a class="tile" href="#/writing"><b>Writing</b><span>บรรยายสิ่งก่อสร้าง 100–120 คำ · notes Mock 3 ชุด + ฝึกเพิ่ม · นับคำ/จับเวลา 75 นาที · ให้คะแนนตามเกณฑ์</span></a>
    <a class="tile" href="#/print"><b>พิมพ์ A4 / PDF</b><span>สรุปคำศัพท์ การ์ดตัด แบบฝึกหัด ข้อสอบ + กระดาษคำตอบ</span></a>
    <a class="tile" href="#/stats"><b>สถิติและความคืบหน้า</b><span>ดูคะแนนย้อนหลัง · Export/Import ไฟล์ JSON</span></a>
   </div>

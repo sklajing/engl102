@@ -33,4 +33,11 @@ for t in ('grammar','vocab','reading'):
     L=[q for q in Q if q['type']==t]
     n=sum(1 for q in L if len(q['options'][q['answer']])==max(map(len,q['options'])) and sorted(map(len,q['options']))[-1]>sorted(map(len,q['options']))[-2])
     print(t,'correct strictly longest:',n,'/',len(L))
+Wr=json.load(open(D+'writing.json',encoding='utf8'))
+for w in Wr:
+    n=len(w['model'].split())
+    if not 100<=n<=120: err.append(('writing-words',w['id'],n))
+    if '\n' in w['model'].strip(): err.append(('writing-paras',w['id']))
+    if len(w['k']['famous'])!=len(w['notes']['famous']): err.append(('writing-famous',w['id']))
+print('writing',len(Wr),[(w['id'],len(w['model'].split())) for w in Wr])
 print('ERRORS',err)

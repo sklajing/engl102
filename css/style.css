@@ -56,3 +56,13 @@ body.pv #printroot{display:block}
 .cover{text-align:center;padding:40px 0}.asheet{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.br{display:flex;gap:6px;align-items:center;margin:4px 0}.bub{display:inline-flex;width:24px;height:24px;border:1px solid #000;border-radius:50%;align-items:center;justify-content:center;font-size:12px}
 
 .bl{display:inline-block;min-width:3.6em;border-bottom:1.5px solid currentColor;margin:0 3px;height:1em;vertical-align:-2px}
+
+/* Writing */
+.cd3 div{min-width:150px}.cd3 .n{font-size:32px}
+table.wn{background:#fff;margin:10px 0}table.wn th{width:34%;vertical-align:top}table.wn ul{margin:0;padding-left:18px}
+textarea{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;line-height:1.6;resize:vertical}
+.chip{display:inline-block;border-radius:20px;padding:2px 10px;font-size:15px;border:1px solid var(--line)}.chip.ok{background:#e8f6ec;border-color:#9bd3ab;color:#14532d}.chip.bad{background:#fdecec;border-color:#f0a8a8;color:#7f1d1d}
+.wd summary{cursor:pointer;color:var(--blue)}.cols2w{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 18px}.cols2w ul{padding-left:20px;margin:4px 0}
+li.y::marker{content:"✓ ";color:var(--ok)}li.n::marker{content:"✗ ";color:var(--bad)}li.n{color:#7f1d1d}
+mark{background:#fff1a8;padding:0 1px}.pill.pex{background:#fff1d6}
+.wlines div{border-bottom:1px solid #999;height:9mm}.wscore td{font-size:13px}
