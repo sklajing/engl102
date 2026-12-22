@@ -98,7 +98,7 @@ function practice(B,p){
    <div class="row"><button class="sec" id="clr">ล้างคำตอบ</button><a class="btn sec" href="#/print/writing?${App.qs({id:b.id,model:0})}">พิมพ์ใบฝึก</a><a class="btn sec" href="#/print/writing?${App.qs({id:b.id,model:1})}">พิมพ์พร้อมตัวอย่าง</a></div>
    <p class="muted">ร่างคำตอบบันทึกอัตโนมัติในเบราว์เซอร์นี้ · การตรวจด้านบนเป็นการตรวจคร่าว ๆ ด้วยคำสำคัญ ไม่ได้ตรวจไวยากรณ์</p></div>
   <div class="card"><h2 style="margin-top:0">ให้คะแนนตัวเอง (ตามเกณฑ์รายวิชา)</h2>
-   ${RUB.map(r=>`<div class="row"><label style="min-width:220px">${r.name} (${r.max})</label><select id="r-${r.k}">${r.lv.map((t,i)=>`<option value="${i}">${i} · ${t}</option>`).join('').replace(`value="${r.max}"`,`value="${r.max}" selected`)}</select></div>`).join('')}
+   ${RUB.map(r=>`<div class="row"><label for="r-${r.k}" style="min-width:220px">${r.name} (${r.max})</label><select id="r-${r.k}"><option value="">เลือกคะแนน</option>${r.lv.map((t,i)=>`<option value="${i}">${i} · ${t}</option>`).join('')}</select></div>`).join('')}
    <div class="row"><label><input type="checkbox" id="r-off"> ออกนอกเรื่อง / ไม่ใช้ notes เลย (0 ทุกหัวข้อ)</label></div>
    <p id="rsum" class="exp"></p><button id="rsv">บันทึกคะแนนลงสถิติ</button></div>
   <div class="card"><button class="sec" id="shm">ดูตัวอย่างคำตอบ</button><div id="mdl" hidden>
@@ -115,7 +115,15 @@ function practice(B,p){
   }
   function score(){
     const t=ta.value,n=words(t),pg=paras(t),off=document.getElementById('r-off').checked;
-    let tot=off?0:RUB.reduce((a,r)=>a+ +document.getElementById('r-'+r.k).value,0);const ded=[];
+    const selections=RUB.map(r=>document.getElementById('r-'+r.k).value);
+    const ready=n>0 && (off || selections.every(value=>value!==''));
+    document.getElementById('rsv').disabled=!ready;
+    if(!ready){
+      document.getElementById('rsum').textContent=n?'เลือกคะแนนให้ครบทุกหัวข้อ':'เขียนคำตอบก่อนประเมินคะแนน';
+      return null;
+    }
+    let tot=off?0:selections.reduce((sum,value)=>sum+Number(value),0);
+    const ded=[];
     if(!off){if(n<100||n>120){tot--;ded.push('จำนวนคำ '+n+' (−1)')}if(pg>1){tot--;ded.push(pg+' ย่อหน้า (−1)')}}
     tot=Math.max(0,tot);
     document.getElementById('rsum').innerHTML=`<b>รวม ${tot}/10</b>${ded.length?' · หัก: '+ded.join(', '):''}${off?' · ออกนอกเรื่อง = 0':''}`;return tot;
@@ -123,7 +131,7 @@ function practice(B,p){
   ta.oninput=check;document.querySelectorAll('[id^=r-]').forEach(e=>e.onchange=score);
   document.getElementById('clr').onclick=()=>{ta.value='';check()};
   document.getElementById('shm').onclick=e=>{const m=document.getElementById('mdl');m.hidden=!m.hidden;e.target.textContent=m.hidden?'ดูตัวอย่างคำตอบ':'ซ่อนตัวอย่างคำตอบ'};
-  document.getElementById('rsv').onclick=e=>{const tot=score();App.update(s=>s.hist.push({t:Date.now(),label:'Writing '+b.name+' ('+words(ta.value)+' คำ)',c:tot,n:10}));e.target.textContent='บันทึกแล้ว ✓'};
+  document.getElementById('rsv').onclick=e=>{const tot=score();if(tot===null)return;App.update(s=>s.hist.push({t:Date.now(),label:'Writing '+b.name+' ('+words(ta.value)+' คำ)',c:tot,n:10}));e.target.textContent='บันทึกแล้ว ✓'};
   document.getElementById('ts').onclick=e=>{
     if(tm){clearInterval(tm);tm=null;e.target.textContent='จับเวลาต่อ';return}
     e.target.textContent='หยุดเวลา';
